@@ -1,466 +1,1098 @@
 {
- "schema": 1,
- "minApp": 1,
- "id": "hoa_tien",
- "version": 2,
- "name": {
-  "en": "Gilded Letter",
-  "vi": "Hoa tiên dát vàng"
- },
- "author": "vBook",
- "preview": "preview.jpg",
- "description": {
-  "en": "Gold-edged letter paper: scrolled corners, a peony cameo from an 1868 botanical plate and a florilegium masthead. After Archive's 鎏金花笺.",
-  "vi": "Giấy viết thư viền vàng: góc hoa văn cuộn, huy hiệu mẫu đơn từ tranh thực vật 1868 và tiêu đề kiểu sổ hoa. Port từ 鎏金花笺 của Archive."
- },
- "tokens": {
-  "background": "#f4edde",
-  "paperEnd": "#ecdfb9",
-  "text": "#183b32",
-  "ink": "#183b32",
-  "gold": "#bc984f",
-  "ribbon": "#9e2b2b",
-  "muted": "ink@62%",
-  "faint": "gold@35%"
- },
- "timeline": [
-  {
-   "at": "00:00",
-   "tokens": {
-    "background": "#10231d",
-    "paperEnd": "#0b1914",
-    "text": "#ecdfb9",
-    "ink": "#ecdfb9",
-    "gold": "#c9a75e"
-   }
+  "schema": 1,
+  "minApp": 1,
+  "id": "hoa_tien",
+  "version": 3,
+  "name": {
+    "en": "Gilded Letter",
+    "vi": "Hoa tiên dát vàng"
   },
-  {
-   "at": "05:15",
-   "tokens": {
-    "background": "#10231d",
-    "paperEnd": "#0b1914",
-    "text": "#ecdfb9",
-    "ink": "#ecdfb9",
-    "gold": "#c9a75e"
-   }
+  "author": "vBook",
+  "preview": "preview.jpg",
+  "description": {
+    "en": "Gold-edged letter paper: scrolled corners, a peony cameo from an 1868 botanical plate and a florilegium masthead. After Archive's 鎏金花笺.",
+    "vi": "Giấy viết thư viền vàng: góc hoa văn cuộn, huy hiệu mẫu đơn từ tranh thực vật 1868 và tiêu đề kiểu sổ hoa. Port từ 鎏金花笺 của Archive."
   },
-  {
-   "at": "05:30",
-   "tokens": {
+  "tokens": {
     "background": "#f4edde",
     "paperEnd": "#ecdfb9",
     "text": "#183b32",
     "ink": "#183b32",
-    "gold": "#bc984f"
-   }
+    "gold": "#bc984f",
+    "ribbon": "#9e2b2b",
+    "muted": "ink@62%",
+    "faint": "gold@35%",
+    "primary": "#1f5446",
+    "onPrimary": "#f4edde",
+    "surface": "#fbf6ea",
+    "onSurface": "#183b32",
+    "onSurfaceVariant": "#4f6a60",
+    "outline": "#bc984f99",
+    "secondaryContainer": "#dde8dc",
+    "onSecondaryContainer": "#183b32",
+    "jade": "#1f5446",
+    "jadeHi": "#2c6b59",
+    "cream": "#f4edde"
   },
-  {
-   "at": "09:00",
-   "tokens": {
-    "background": "#f4edde",
-    "paperEnd": "#ecdfb9",
-    "text": "#183b32",
-    "ink": "#183b32",
-    "gold": "#bc984f"
-   }
+  "timeline": [
+    {
+      "at": "00:00",
+      "tokens": {
+        "background": "#10231d",
+        "paperEnd": "#0b1914",
+        "text": "#ecdfb9",
+        "ink": "#ecdfb9",
+        "gold": "#c9a75e",
+        "primary": "#c9a75e",
+        "onPrimary": "#10231d",
+        "surface": "#173229",
+        "onSurface": "#ecdfb9",
+        "onSurfaceVariant": "#b5c4b0",
+        "outline": "#c9a75e80",
+        "secondaryContainer": "#21463a",
+        "onSecondaryContainer": "#ecdfb9",
+        "jade": "#22503f",
+        "jadeHi": "#2f6652",
+        "cream": "#ecdfb9"
+      }
+    },
+    {
+      "at": "05:15",
+      "tokens": {
+        "background": "#10231d",
+        "paperEnd": "#0b1914",
+        "text": "#ecdfb9",
+        "ink": "#ecdfb9",
+        "gold": "#c9a75e",
+        "primary": "#c9a75e",
+        "onPrimary": "#10231d",
+        "surface": "#173229",
+        "onSurface": "#ecdfb9",
+        "onSurfaceVariant": "#b5c4b0",
+        "outline": "#c9a75e80",
+        "secondaryContainer": "#21463a",
+        "onSecondaryContainer": "#ecdfb9",
+        "jade": "#22503f",
+        "jadeHi": "#2f6652",
+        "cream": "#ecdfb9"
+      }
+    },
+    {
+      "at": "05:30",
+      "tokens": {
+        "background": "#f4edde",
+        "paperEnd": "#ecdfb9",
+        "text": "#183b32",
+        "ink": "#183b32",
+        "gold": "#bc984f",
+        "primary": "#1f5446",
+        "onPrimary": "#f4edde",
+        "surface": "#fbf6ea",
+        "onSurface": "#183b32",
+        "onSurfaceVariant": "#4f6a60",
+        "outline": "#bc984f99",
+        "secondaryContainer": "#dde8dc",
+        "onSecondaryContainer": "#183b32",
+        "jade": "#1f5446",
+        "jadeHi": "#2c6b59",
+        "cream": "#f4edde"
+      }
+    },
+    {
+      "at": "09:00",
+      "tokens": {
+        "background": "#f4edde",
+        "paperEnd": "#ecdfb9",
+        "text": "#183b32",
+        "ink": "#183b32",
+        "gold": "#bc984f",
+        "primary": "#1f5446",
+        "onPrimary": "#f4edde",
+        "surface": "#fbf6ea",
+        "onSurface": "#183b32",
+        "onSurfaceVariant": "#4f6a60",
+        "outline": "#bc984f99",
+        "secondaryContainer": "#dde8dc",
+        "onSecondaryContainer": "#183b32",
+        "jade": "#1f5446",
+        "jadeHi": "#2c6b59",
+        "cream": "#f4edde"
+      }
+    },
+    {
+      "at": "17:00",
+      "tokens": {
+        "background": "#f4edde",
+        "paperEnd": "#ecdfb9",
+        "text": "#183b32",
+        "ink": "#183b32",
+        "gold": "#bc984f",
+        "primary": "#1f5446",
+        "onPrimary": "#f4edde",
+        "surface": "#fbf6ea",
+        "onSurface": "#183b32",
+        "onSurfaceVariant": "#4f6a60",
+        "outline": "#bc984f99",
+        "secondaryContainer": "#dde8dc",
+        "onSecondaryContainer": "#183b32",
+        "jade": "#1f5446",
+        "jadeHi": "#2c6b59",
+        "cream": "#f4edde"
+      }
+    },
+    {
+      "at": "18:30",
+      "tokens": {
+        "background": "#f4edde",
+        "paperEnd": "#ecdfb9",
+        "text": "#183b32",
+        "ink": "#183b32",
+        "gold": "#bc984f",
+        "primary": "#1f5446",
+        "onPrimary": "#f4edde",
+        "surface": "#fbf6ea",
+        "onSurface": "#183b32",
+        "onSurfaceVariant": "#4f6a60",
+        "outline": "#bc984f99",
+        "secondaryContainer": "#dde8dc",
+        "onSecondaryContainer": "#183b32",
+        "jade": "#1f5446",
+        "jadeHi": "#2c6b59",
+        "cream": "#f4edde"
+      }
+    },
+    {
+      "at": "19:45",
+      "tokens": {
+        "background": "#f4edde",
+        "paperEnd": "#ecdfb9",
+        "text": "#183b32",
+        "ink": "#183b32",
+        "gold": "#bc984f",
+        "primary": "#1f5446",
+        "onPrimary": "#f4edde",
+        "surface": "#fbf6ea",
+        "onSurface": "#183b32",
+        "onSurfaceVariant": "#4f6a60",
+        "outline": "#bc984f99",
+        "secondaryContainer": "#dde8dc",
+        "onSecondaryContainer": "#183b32",
+        "jade": "#1f5446",
+        "jadeHi": "#2c6b59",
+        "cream": "#f4edde"
+      }
+    },
+    {
+      "at": "20:00",
+      "tokens": {
+        "background": "#10231d",
+        "paperEnd": "#0b1914",
+        "text": "#ecdfb9",
+        "ink": "#ecdfb9",
+        "gold": "#c9a75e",
+        "primary": "#c9a75e",
+        "onPrimary": "#10231d",
+        "surface": "#173229",
+        "onSurface": "#ecdfb9",
+        "onSurfaceVariant": "#b5c4b0",
+        "outline": "#c9a75e80",
+        "secondaryContainer": "#21463a",
+        "onSecondaryContainer": "#ecdfb9",
+        "jade": "#22503f",
+        "jadeHi": "#2f6652",
+        "cream": "#ecdfb9"
+      }
+    }
+  ],
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "background": "#10231d",
+        "paperEnd": "#0b1914",
+        "text": "#ecdfb9",
+        "ink": "#ecdfb9",
+        "gold": "#c9a75e",
+        "primary": "#c9a75e",
+        "onPrimary": "#10231d",
+        "surface": "#173229",
+        "onSurface": "#ecdfb9",
+        "onSurfaceVariant": "#b5c4b0",
+        "outline": "#c9a75e80",
+        "secondaryContainer": "#21463a",
+        "onSecondaryContainer": "#ecdfb9",
+        "jade": "#22503f",
+        "jadeHi": "#2f6652",
+        "cream": "#ecdfb9"
+      }
+    }
+  ],
+  "body": {
+    "top": 116,
+    "bottom": 82,
+    "left": 38,
+    "right": 38
   },
-  {
-   "at": "17:00",
-   "tokens": {
-    "background": "#f4edde",
-    "paperEnd": "#ecdfb9",
-    "text": "#183b32",
-    "ink": "#183b32",
-    "gold": "#bc984f"
-   }
-  },
-  {
-   "at": "18:30",
-   "tokens": {
-    "background": "#f4edde",
-    "paperEnd": "#ecdfb9",
-    "text": "#183b32",
-    "ink": "#183b32",
-    "gold": "#bc984f"
-   }
-  },
-  {
-   "at": "19:45",
-   "tokens": {
-    "background": "#f4edde",
-    "paperEnd": "#ecdfb9",
-    "text": "#183b32",
-    "ink": "#183b32",
-    "gold": "#bc984f"
-   }
-  },
-  {
-   "at": "20:00",
-   "tokens": {
-    "background": "#10231d",
-    "paperEnd": "#0b1914",
-    "text": "#ecdfb9",
-    "ink": "#ecdfb9",
-    "gold": "#c9a75e"
-   }
+  "layers": [
+    {
+      "type": "shape",
+      "anchor": "page",
+      "rect": {},
+      "z": -4,
+      "fill": "background",
+      "fillEnd": "paperEnd"
+    },
+    {
+      "type": "texture",
+      "texture": "paper",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.35,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "texture",
+      "texture": "paper",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.1,
+      "when": {
+        "time": "20:00-05:30"
+      }
+    },
+    {
+      "type": "texture",
+      "texture": "paper",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.1,
+      "when": {
+        "dark": true,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "shape",
+      "anchor": "body",
+      "rect": {
+        "left": -24,
+        "right": -24,
+        "top": -20,
+        "bottom": -20
+      },
+      "z": -1,
+      "stroke": "gold",
+      "strokeWidth": 1.4
+    },
+    {
+      "type": "shape",
+      "anchor": "body",
+      "rect": {
+        "left": -19,
+        "right": -19,
+        "top": -15,
+        "bottom": -15
+      },
+      "z": -1,
+      "stroke": "gold@55%",
+      "strokeWidth": 0.6
+    },
+    {
+      "type": "image",
+      "src": "images/corner-nw.png",
+      "fit": "contain",
+      "anchor": "body",
+      "rect": {
+        "left": -30,
+        "top": -26,
+        "width": 58,
+        "height": 58
+      },
+      "z": -1
+    },
+    {
+      "type": "image",
+      "src": "images/corner-ne.png",
+      "fit": "contain",
+      "anchor": "body",
+      "rect": {
+        "right": -30,
+        "top": -26,
+        "width": 58,
+        "height": 58
+      },
+      "z": -1
+    },
+    {
+      "type": "image",
+      "src": "images/corner-sw.png",
+      "fit": "contain",
+      "anchor": "body",
+      "rect": {
+        "left": -30,
+        "bottom": -26,
+        "width": 58,
+        "height": 58
+      },
+      "z": -1
+    },
+    {
+      "type": "image",
+      "src": "images/corner-se.png",
+      "fit": "contain",
+      "anchor": "body",
+      "rect": {
+        "right": -30,
+        "bottom": -26,
+        "width": 58,
+        "height": 58
+      },
+      "z": -1
+    },
+    {
+      "type": "text",
+      "value": "F L O R I L E G I U M",
+      "anchor": "top",
+      "rect": {
+        "left": 32,
+        "right": 110,
+        "top": 18,
+        "height": 12
+      },
+      "size": 8,
+      "color": "gold",
+      "align": "start",
+      "z": 1,
+      "font": "serif",
+      "letterSpacing": 1.5
+    },
+    {
+      "type": "text",
+      "value": "{book.name}",
+      "anchor": "top",
+      "rect": {
+        "left": 32,
+        "right": 110,
+        "top": 33,
+        "height": 14
+      },
+      "size": 9.5,
+      "color": "muted",
+      "align": "start",
+      "z": 1,
+      "font": "serif",
+      "italic": true
+    },
+    {
+      "type": "text",
+      "value": "{chapter.title}",
+      "anchor": "top",
+      "rect": {
+        "left": 32,
+        "right": 110,
+        "top": 48,
+        "height": 26
+      },
+      "size": 17,
+      "color": "ink",
+      "align": "start",
+      "z": 1,
+      "font": "serif",
+      "weight": 600
+    },
+    {
+      "type": "shape",
+      "anchor": "top",
+      "rect": {
+        "left": 32,
+        "top": 82,
+        "width": 120,
+        "height": 2
+      },
+      "z": 1,
+      "shape": "line",
+      "stroke": "gold",
+      "strokeWidth": 0.8
+    },
+    {
+      "type": "text",
+      "value": "❦",
+      "anchor": "top",
+      "rect": {
+        "left": 154,
+        "top": 74,
+        "width": 18,
+        "height": 16
+      },
+      "size": 11,
+      "color": "gold",
+      "align": "center",
+      "z": 1,
+      "font": "serif"
+    },
+    {
+      "type": "shape",
+      "anchor": "page",
+      "rect": {
+        "right": 118,
+        "top": 0,
+        "width": 11,
+        "height": 46
+      },
+      "z": 1,
+      "fill": "ribbon"
+    },
+    {
+      "type": "text",
+      "value": "✧",
+      "anchor": "page",
+      "rect": {
+        "right": 116,
+        "top": 40,
+        "width": 15,
+        "height": 14
+      },
+      "size": 9,
+      "color": "gold",
+      "align": "center",
+      "z": 1,
+      "font": "serif"
+    },
+    {
+      "type": "image",
+      "src": "images/cameo.webp",
+      "fit": "contain",
+      "anchor": "top",
+      "rect": {
+        "right": 30,
+        "top": 14,
+        "width": 70,
+        "height": 70
+      },
+      "z": 1
+    },
+    {
+      "type": "text",
+      "value": "✦",
+      "anchor": "top",
+      "rect": {
+        "right": 24,
+        "top": 80,
+        "width": 12,
+        "height": 12
+      },
+      "size": 8,
+      "color": "gold",
+      "align": "center",
+      "z": 1,
+      "font": "serif"
+    },
+    {
+      "type": "text",
+      "value": "時 · 光   § {chapter.index}",
+      "anchor": "bottom",
+      "rect": {
+        "left": 34,
+        "top": 36,
+        "width": 140,
+        "height": 14
+      },
+      "size": 8.5,
+      "color": "muted",
+      "align": "start",
+      "z": 1,
+      "font": "serif",
+      "letterSpacing": 1
+    },
+    {
+      "type": "text",
+      "value": "❧  {page.index}  ☙",
+      "anchor": "bottom",
+      "rect": {
+        "top": 32,
+        "width": 120,
+        "height": 18
+      },
+      "size": 12,
+      "color": "ink",
+      "align": "center",
+      "z": 1,
+      "font": "serif"
+    },
+    {
+      "type": "text",
+      "value": "書 · 程   {percent(book.progress)}",
+      "anchor": "bottom",
+      "rect": {
+        "right": 34,
+        "top": 36,
+        "width": 150,
+        "height": 14
+      },
+      "size": 8.5,
+      "color": "muted",
+      "align": "end",
+      "z": 1,
+      "font": "serif",
+      "letterSpacing": 1
+    },
+    {
+      "type": "shape",
+      "anchor": "bottom",
+      "rect": {
+        "left": 34,
+        "right": 34,
+        "top": 60,
+        "height": 1
+      },
+      "z": 1,
+      "fill": "faint"
+    },
+    {
+      "type": "shape",
+      "anchor": "bottom",
+      "rect": {
+        "left": 34,
+        "right": 34,
+        "top": 60,
+        "height": 1
+      },
+      "z": 1,
+      "fill": "gold",
+      "progress": "chapter.progress"
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "bases": [
+      "Material3"
+    ],
+    "type": {
+      "display": {
+        "font": "serif",
+        "weight": 600
+      },
+      "title": {
+        "font": "serif",
+        "weight": 600,
+        "letterSpacing": 0.3
+      },
+      "heading": {
+        "font": "serif",
+        "weight": 600
+      },
+      "label": {
+        "letterSpacing": 0.6
+      }
+    },
+    "global": {
+      "transition": "fade",
+      "motion": "gentle",
+      "ripple": "gold@25%"
+    },
+    "page": {
+      "fill": "linear-gradient(180deg, background, paperEnd)",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/corner-sw.png",
+          "fit": "contain",
+          "rect": {
+            "left": 4,
+            "bottom": 90,
+            "width": 72,
+            "height": 72
+          },
+          "z": -1,
+          "opacity": 0.55
+        },
+        {
+          "type": "image",
+          "src": "images/corner-se.png",
+          "fit": "contain",
+          "rect": {
+            "right": 4,
+            "bottom": 90,
+            "width": 72,
+            "height": 72
+          },
+          "z": -1,
+          "opacity": 0.55
+        }
+      ]
+    },
+    "components": {
+      "bar.top": {
+        "fill": "linear-gradient(180deg, paperEnd, background)",
+        "height": 72,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/corner-ne.png",
+            "fit": "contain",
+            "rect": {
+              "right": -4,
+              "top": -4,
+              "width": 86,
+              "height": 86
+            },
+            "z": -1,
+            "opacity": 0.85
+          },
+          {
+            "type": "shape",
+            "fill": "ribbon",
+            "z": -1,
+            "rect": {
+              "right": 112,
+              "top": 0,
+              "width": 8,
+              "height": 26
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_rule_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 10
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_rule_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 10
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "bar.top:title": {
+        "text": {
+          "font": "serif",
+          "weight": 600,
+          "letterSpacing": 0.5,
+          "color": "ink"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "gold"
+        }
+      },
+      "control.iconButton": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "gold@80%"
+        },
+        "radius": "full",
+        "height": 36,
+        "content": "primary"
+      },
+      "surface.card": {
+        "fill": "surface",
+        "radius": 4,
+        "border": {
+          "width": 1.2,
+          "color": "gold",
+          "style": "double"
+        },
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/app_marker_light.png",
+            "fit": "contain",
+            "rect": {
+              "left": -5,
+              "top": -5,
+              "width": 12,
+              "height": 12
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_marker_dark.png",
+            "fit": "contain",
+            "rect": {
+              "left": -5,
+              "top": -5,
+              "width": 12,
+              "height": 12
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.dialog": {
+        "fill": "surface",
+        "radius": 4,
+        "border": {
+          "width": 1.4,
+          "color": "gold",
+          "style": "double"
+        },
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/cameo.webp",
+            "fit": "contain",
+            "rect": {
+              "right": 12,
+              "top": 12,
+              "width": 40,
+              "height": 40
+            },
+            "z": 1
+          }
+        ]
+      },
+      "surface.dialog:title": {
+        "text": {
+          "font": "serif",
+          "weight": 600,
+          "color": "ink"
+        }
+      },
+      "surface.sheet": {
+        "fill": "surface",
+        "radius": [
+          14,
+          14,
+          0,
+          0
+        ],
+        "border": {
+          "width": 1.2,
+          "color": "gold"
+        }
+      },
+      "surface.sheet:handle": {
+        "fill": "gold",
+        "minWidth": 40,
+        "height": 4,
+        "radius": "full"
+      },
+      "surface.field": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "gold@80%"
+        },
+        "radius": 4,
+        "@focused": {
+          "border": {
+            "width": 1.5,
+            "color": "primary"
+          }
+        }
+      },
+      "control.button.primary": {
+        "fill": "linear-gradient(180deg, jadeHi, jade)",
+        "content": "cream",
+        "radius": 4,
+        "border": {
+          "width": 1.2,
+          "color": "gold",
+          "style": "double"
+        },
+        "shadow": 1,
+        "text": {
+          "weight": 600,
+          "letterSpacing": 1
+        }
+      },
+      "control.button.filled": {
+        "fill": "jade",
+        "content": "cream",
+        "radius": 4,
+        "border": {
+          "width": 1,
+          "color": "gold"
+        }
+      },
+      "control.chip": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "gold@80%"
+        },
+        "radius": 4,
+        "@selected": {
+          "fill": "primary",
+          "content": "onPrimary",
+          "border": {
+            "width": 1,
+            "color": "gold"
+          }
+        }
+      },
+      "control.tile": {
+        "fill": "surface",
+        "radius": 4,
+        "border": {
+          "width": 1,
+          "color": "gold@70%"
+        },
+        "@selected": {
+          "fill": "secondaryContainer",
+          "border": {
+            "width": 1.4,
+            "color": "gold",
+            "style": "double"
+          },
+          "layers": [
+            {
+              "type": "image",
+              "src": "images/app_marker_light.png",
+              "fit": "contain",
+              "rect": {
+                "right": 6,
+                "top": 6,
+                "width": 14,
+                "height": 14
+              },
+              "z": 1,
+              "when": {
+                "dark": false
+              }
+            },
+            {
+              "type": "image",
+              "src": "images/app_marker_dark.png",
+              "fit": "contain",
+              "rect": {
+                "right": 6,
+                "top": 6,
+                "width": 14,
+                "height": 14
+              },
+              "z": 1,
+              "when": {
+                "dark": true
+              }
+            }
+          ]
+        }
+      },
+      "control.segment": {
+        "fill": "secondaryContainer",
+        "border": {
+          "width": 1,
+          "color": "gold@70%"
+        },
+        "radius": 4
+      },
+      "control.row": {
+        "icon": {
+          "color": "primary",
+          "well": {
+            "fill": "gold@16%",
+            "radius": 4
+          }
+        }
+      },
+      "control.menuItem": {
+        "@selected": {
+          "content": "primary"
+        }
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary",
+          "radius": 4
+        }
+      },
+      "indicator.tab": {
+        "@selected": {
+          "variant": "underline",
+          "fill": "gold",
+          "content": "primary",
+          "height": 3
+        }
+      },
+      "indicator.segment": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary",
+          "border": {
+            "width": 1,
+            "color": "gold"
+          },
+          "radius": 4
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "font": "serif",
+          "weight": 600,
+          "letterSpacing": 0.8
+        }
+      },
+      "separator.section:marker": {
+        "container": "replace",
+        "height": 14,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/app_marker_light.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_marker_dark.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "separator.divider": {
+        "variant": "fade",
+        "fill": "gold@60%"
+      },
+      "toggle.switch:track": {
+        "fill": "surface",
+        "border": {
+          "width": 1.2,
+          "color": "gold"
+        },
+        "@checked": {
+          "fill": "primary",
+          "border": {
+            "width": 1.2,
+            "color": "gold"
+          }
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "gold",
+        "@checked": {
+          "fill": "onPrimary"
+        }
+      },
+      "toggle.checkbox": {
+        "fill": "surface",
+        "border": {
+          "width": 1.2,
+          "color": "gold"
+        },
+        "radius": 3,
+        "@checked": {
+          "fill": "primary",
+          "border": {
+            "width": 1.2,
+            "color": "gold"
+          }
+        }
+      },
+      "toggle.checkbox:mark": {
+        "fill": "onPrimary"
+      },
+      "value.progress:track": {
+        "fill": "faint"
+      },
+      "value.progress:fill": {
+        "fill": "linear-gradient(90deg, gold, primary)"
+      },
+      "value.slider:track": {
+        "fill": "faint"
+      },
+      "value.slider:fill": {
+        "fill": "primary"
+      },
+      "value.circular": {
+        "height": 9
+      },
+      "value.circular:track": {
+        "fill": "faint"
+      },
+      "value.circular:fill": {
+        "fill": "primary"
+      },
+      "media.cover": {
+        "radius": 3,
+        "border": {
+          "width": 1,
+          "color": "gold",
+          "style": "double"
+        },
+        "shadow": 1
+      },
+      "media.cover:tag": {
+        "fill": "#10231de0"
+      },
+      "media.avatar": {
+        "border": {
+          "width": 1.5,
+          "color": "gold"
+        }
+      },
+      "feedback.tag": {
+        "fill": "gold@18%",
+        "border": {
+          "width": 1,
+          "color": "gold@70%"
+        },
+        "content": "primary",
+        "radius": 3
+      },
+      "feedback.toast": {
+        "fill": "jade",
+        "border": {
+          "width": 1,
+          "color": "gold"
+        },
+        "content": "cream",
+        "radius": 4
+      }
+    }
   }
- ],
- "palettes": [
-  {
-   "when": {
-    "dark": true
-   },
-   "tokens": {
-    "background": "#10231d",
-    "paperEnd": "#0b1914",
-    "text": "#ecdfb9",
-    "ink": "#ecdfb9",
-    "gold": "#c9a75e"
-   }
-  }
- ],
- "body": {
-  "top": 116,
-  "bottom": 82,
-  "left": 38,
-  "right": 38
- },
- "layers": [
-  {
-   "type": "shape",
-   "anchor": "page",
-   "rect": {},
-   "z": -4,
-   "fill": "background",
-   "fillEnd": "paperEnd"
-  },
-  {
-   "type": "texture",
-   "texture": "paper",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.35,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "texture",
-   "texture": "paper",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.1,
-   "when": {
-    "time": "20:00-05:30"
-   }
-  },
-  {
-   "type": "texture",
-   "texture": "paper",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.1,
-   "when": {
-    "dark": true,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "shape",
-   "anchor": "body",
-   "rect": {
-    "left": -24,
-    "right": -24,
-    "top": -20,
-    "bottom": -20
-   },
-   "z": -1,
-   "stroke": "gold",
-   "strokeWidth": 1.4
-  },
-  {
-   "type": "shape",
-   "anchor": "body",
-   "rect": {
-    "left": -19,
-    "right": -19,
-    "top": -15,
-    "bottom": -15
-   },
-   "z": -1,
-   "stroke": "gold@55%",
-   "strokeWidth": 0.6
-  },
-  {
-   "type": "image",
-   "src": "images/corner-nw.png",
-   "fit": "contain",
-   "anchor": "body",
-   "rect": {
-    "left": -30,
-    "top": -26,
-    "width": 58,
-    "height": 58
-   },
-   "z": -1
-  },
-  {
-   "type": "image",
-   "src": "images/corner-ne.png",
-   "fit": "contain",
-   "anchor": "body",
-   "rect": {
-    "right": -30,
-    "top": -26,
-    "width": 58,
-    "height": 58
-   },
-   "z": -1
-  },
-  {
-   "type": "image",
-   "src": "images/corner-sw.png",
-   "fit": "contain",
-   "anchor": "body",
-   "rect": {
-    "left": -30,
-    "bottom": -26,
-    "width": 58,
-    "height": 58
-   },
-   "z": -1
-  },
-  {
-   "type": "image",
-   "src": "images/corner-se.png",
-   "fit": "contain",
-   "anchor": "body",
-   "rect": {
-    "right": -30,
-    "bottom": -26,
-    "width": 58,
-    "height": 58
-   },
-   "z": -1
-  },
-  {
-   "type": "text",
-   "value": "F L O R I L E G I U M",
-   "anchor": "top",
-   "rect": {
-    "left": 32,
-    "right": 110,
-    "top": 18,
-    "height": 12
-   },
-   "size": 8,
-   "color": "gold",
-   "align": "start",
-   "z": 1,
-   "font": "serif",
-   "letterSpacing": 1.5
-  },
-  {
-   "type": "text",
-   "value": "{book.name}",
-   "anchor": "top",
-   "rect": {
-    "left": 32,
-    "right": 110,
-    "top": 33,
-    "height": 14
-   },
-   "size": 9.5,
-   "color": "muted",
-   "align": "start",
-   "z": 1,
-   "font": "serif",
-   "italic": true
-  },
-  {
-   "type": "text",
-   "value": "{chapter.title}",
-   "anchor": "top",
-   "rect": {
-    "left": 32,
-    "right": 110,
-    "top": 48,
-    "height": 26
-   },
-   "size": 17,
-   "color": "ink",
-   "align": "start",
-   "z": 1,
-   "font": "serif",
-   "weight": 600
-  },
-  {
-   "type": "shape",
-   "anchor": "top",
-   "rect": {
-    "left": 32,
-    "top": 82,
-    "width": 120,
-    "height": 2
-   },
-   "z": 1,
-   "shape": "line",
-   "stroke": "gold",
-   "strokeWidth": 0.8
-  },
-  {
-   "type": "text",
-   "value": "❦",
-   "anchor": "top",
-   "rect": {
-    "left": 154,
-    "top": 74,
-    "width": 18,
-    "height": 16
-   },
-   "size": 11,
-   "color": "gold",
-   "align": "center",
-   "z": 1,
-   "font": "serif"
-  },
-  {
-   "type": "shape",
-   "anchor": "page",
-   "rect": {
-    "right": 118,
-    "top": 0,
-    "width": 11,
-    "height": 46
-   },
-   "z": 1,
-   "fill": "ribbon"
-  },
-  {
-   "type": "text",
-   "value": "✧",
-   "anchor": "page",
-   "rect": {
-    "right": 116,
-    "top": 40,
-    "width": 15,
-    "height": 14
-   },
-   "size": 9,
-   "color": "gold",
-   "align": "center",
-   "z": 1,
-   "font": "serif"
-  },
-  {
-   "type": "image",
-   "src": "images/cameo.webp",
-   "fit": "contain",
-   "anchor": "top",
-   "rect": {
-    "right": 30,
-    "top": 14,
-    "width": 70,
-    "height": 70
-   },
-   "z": 1
-  },
-  {
-   "type": "text",
-   "value": "✦",
-   "anchor": "top",
-   "rect": {
-    "right": 24,
-    "top": 80,
-    "width": 12,
-    "height": 12
-   },
-   "size": 8,
-   "color": "gold",
-   "align": "center",
-   "z": 1,
-   "font": "serif"
-  },
-  {
-   "type": "text",
-   "value": "時 · 光   § {chapter.index}",
-   "anchor": "bottom",
-   "rect": {
-    "left": 34,
-    "top": 36,
-    "width": 140,
-    "height": 14
-   },
-   "size": 8.5,
-   "color": "muted",
-   "align": "start",
-   "z": 1,
-   "font": "serif",
-   "letterSpacing": 1
-  },
-  {
-   "type": "text",
-   "value": "❧  {page.index}  ☙",
-   "anchor": "bottom",
-   "rect": {
-    "top": 32,
-    "width": 120,
-    "height": 18
-   },
-   "size": 12,
-   "color": "ink",
-   "align": "center",
-   "z": 1,
-   "font": "serif"
-  },
-  {
-   "type": "text",
-   "value": "書 · 程   {percent(book.progress)}",
-   "anchor": "bottom",
-   "rect": {
-    "right": 34,
-    "top": 36,
-    "width": 150,
-    "height": 14
-   },
-   "size": 8.5,
-   "color": "muted",
-   "align": "end",
-   "z": 1,
-   "font": "serif",
-   "letterSpacing": 1
-  },
-  {
-   "type": "shape",
-   "anchor": "bottom",
-   "rect": {
-    "left": 34,
-    "right": 34,
-    "top": 60,
-    "height": 1
-   },
-   "z": 1,
-   "fill": "faint"
-  },
-  {
-   "type": "shape",
-   "anchor": "bottom",
-   "rect": {
-    "left": 34,
-    "right": 34,
-    "top": 60,
-    "height": 1
-   },
-   "z": 1,
-   "fill": "gold",
-   "progress": "chapter.progress"
-  }
- ]
 }

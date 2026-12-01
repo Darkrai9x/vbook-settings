@@ -48,6 +48,12 @@ def package(src: pathlib.Path) -> dict:
         "preview": BASE_URL + "previews/" + preview_name + f"?v={skin.get('version', 1)}",
         "url": BASE_URL + f"{skin_id}.zip?v={skin.get('version', 1)}",
         "size": target.stat().st_size,
+        # What it dresses: the reading page (its layers / body at the top level or a `reader` group,
+        # or any skin without an `app` group) and / or the app. Older apps ignore the key.
+        "scopes": [s for s, has in (
+            ("reader", "layers" in skin or "body" in skin or "reader" in skin or "app" not in skin),
+            ("app", isinstance(skin.get("app"), dict)),
+        ) if has],
     }
 
 

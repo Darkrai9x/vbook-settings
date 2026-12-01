@@ -1,361 +1,962 @@
 {
- "schema": 1,
- "minApp": 1,
- "id": "vo_hoc_tro",
- "version": 2,
- "name": {
-  "en": "School Notebook",
-  "vi": "Vở học trò"
- },
- "author": "vBook",
- "preview": "preview.jpg",
- "description": {
-  "en": "A spiral-bound grid notebook with a red margin and pen doodles by day; at night it turns into a chalk blackboard.",
-  "vi": "Vở ô li gáy lò xo, lề đỏ và hình vẽ bút bi ban ngày; ban đêm hoá thành bảng đen phấn trắng."
- },
- "tokens": {
-  "background": "#fdfdf8",
-  "text": "#1f2a44",
-  "ink": "#1f2a44",
-  "margin": "#e35d5b",
-  "board": "#fdfdf8",
-  "muted": "ink@55%",
-  "faint": "ink@14%",
-  "label": "#fff7c2"
- },
- "timeline": [
-  {
-   "at": "00:00",
-   "tokens": {
-    "background": "#23382e",
-    "text": "#f1eee4",
-    "ink": "#f1eee4",
-    "margin": "#f3a6a4",
-    "board": "#23382e"
-   }
+  "schema": 1,
+  "minApp": 1,
+  "id": "vo_hoc_tro",
+  "version": 3,
+  "name": {
+    "en": "School Notebook",
+    "vi": "Vở học trò"
   },
-  {
-   "at": "05:15",
-   "tokens": {
-    "background": "#23382e",
-    "text": "#f1eee4",
-    "ink": "#f1eee4",
-    "margin": "#f3a6a4",
-    "board": "#23382e"
-   }
+  "author": "vBook",
+  "preview": "preview.jpg",
+  "description": {
+    "en": "A spiral-bound grid notebook with a red margin and pen doodles by day; at night it turns into a chalk blackboard.",
+    "vi": "Vở ô li gáy lò xo, lề đỏ và hình vẽ bút bi ban ngày; ban đêm hoá thành bảng đen phấn trắng."
   },
-  {
-   "at": "05:30",
-   "tokens": {
+  "tokens": {
     "background": "#fdfdf8",
     "text": "#1f2a44",
     "ink": "#1f2a44",
     "margin": "#e35d5b",
-    "board": "#fdfdf8"
-   }
+    "board": "#fdfdf8",
+    "muted": "ink@55%",
+    "faint": "ink@14%",
+    "label": "#fff7c2",
+    "primary": "#2f5bd3",
+    "onPrimary": "#ffffff",
+    "surface": "#ffffff",
+    "onSurface": "#1f2a44",
+    "onSurfaceVariant": "#55607a",
+    "outline": "#9fb3d9a0",
+    "secondaryContainer": "#e3ebfb",
+    "onSecondaryContainer": "#1b3a8a",
+    "pen": "#2f5bd3",
+    "gridLine": "#9fb3d9",
+    "band": "#eef2fb",
+    "labelInk": "#1f2a44"
   },
-  {
-   "at": "09:00",
-   "tokens": {
-    "background": "#fdfdf8",
-    "text": "#1f2a44",
-    "ink": "#1f2a44",
-    "margin": "#e35d5b",
-    "board": "#fdfdf8"
-   }
-  },
-  {
-   "at": "17:00",
-   "tokens": {
-    "background": "#fdfdf8",
-    "text": "#1f2a44",
-    "ink": "#1f2a44",
-    "margin": "#e35d5b",
-    "board": "#fdfdf8"
-   }
-  },
-  {
-   "at": "18:30",
-   "tokens": {
-    "background": "#fdfdf8",
-    "text": "#1f2a44",
-    "ink": "#1f2a44",
-    "margin": "#e35d5b",
-    "board": "#fdfdf8"
-   }
-  },
-  {
-   "at": "19:45",
-   "tokens": {
-    "background": "#fdfdf8",
-    "text": "#1f2a44",
-    "ink": "#1f2a44",
-    "margin": "#e35d5b",
-    "board": "#fdfdf8"
-   }
-  },
-  {
-   "at": "20:00",
-   "tokens": {
-    "background": "#23382e",
-    "text": "#f1eee4",
-    "ink": "#f1eee4",
-    "margin": "#f3a6a4",
-    "board": "#23382e"
-   }
-  }
- ],
- "palettes": [
-  {
-   "when": {
-    "dark": true
-   },
-   "tokens": {
-    "background": "#23382e",
-    "text": "#f1eee4",
-    "ink": "#f1eee4",
-    "margin": "#f3a6a4",
-    "board": "#23382e"
-   }
-  }
- ],
- "body": {
-  "top": 110,
-  "bottom": 66,
-  "left": 46,
-  "right": 26
- },
- "layers": [
-  {
-   "type": "image",
-   "src": "images/grid.png",
-   "fit": "crop",
-   "anchor": "page",
-   "rect": {},
-   "z": -3,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "texture",
-   "texture": "linen",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.0,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "texture",
-   "texture": "linen",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.25,
-   "when": {
-    "time": "20:00-05:30"
-   }
-  },
-  {
-   "type": "texture",
-   "texture": "linen",
-   "anchor": "page",
-   "rect": {},
-   "radius": 0,
-   "z": -2,
-   "opacity": 0.25,
-   "when": {
-    "dark": true,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "image",
-   "src": "images/spiral.png",
-   "fit": "crop",
-   "anchor": "top",
-   "rect": {
-    "left": 0,
-    "right": 0,
-    "top": -8,
-    "height": 46
-   },
-   "z": 1,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "shape",
-   "anchor": "page",
-   "rect": {
-    "left": 34,
-    "top": 0,
-    "bottom": 0,
-    "width": 1.5
-   },
-   "z": -2,
-   "fill": "margin"
-  },
-  {
-   "type": "shape",
-   "anchor": "top",
-   "rect": {
+  "timeline": [
+    {
+      "at": "00:00",
+      "tokens": {
+        "background": "#23382e",
+        "text": "#f1eee4",
+        "ink": "#f1eee4",
+        "margin": "#f3a6a4",
+        "board": "#23382e",
+        "primary": "#f6e27a",
+        "onPrimary": "#23382e",
+        "surface": "#2b4437",
+        "onSurface": "#f1eee4",
+        "onSurfaceVariant": "#c5cbbd",
+        "outline": "#f1eee466",
+        "secondaryContainer": "#3a5546",
+        "onSecondaryContainer": "#f6f1df",
+        "pen": "#a9c8ff",
+        "gridLine": "#f1eee4",
+        "band": "#1d3027",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "05:15",
+      "tokens": {
+        "background": "#23382e",
+        "text": "#f1eee4",
+        "ink": "#f1eee4",
+        "margin": "#f3a6a4",
+        "board": "#23382e",
+        "primary": "#f6e27a",
+        "onPrimary": "#23382e",
+        "surface": "#2b4437",
+        "onSurface": "#f1eee4",
+        "onSurfaceVariant": "#c5cbbd",
+        "outline": "#f1eee466",
+        "secondaryContainer": "#3a5546",
+        "onSecondaryContainer": "#f6f1df",
+        "pen": "#a9c8ff",
+        "gridLine": "#f1eee4",
+        "band": "#1d3027",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "05:30",
+      "tokens": {
+        "background": "#fdfdf8",
+        "text": "#1f2a44",
+        "ink": "#1f2a44",
+        "margin": "#e35d5b",
+        "board": "#fdfdf8",
+        "primary": "#2f5bd3",
+        "onPrimary": "#ffffff",
+        "surface": "#ffffff",
+        "onSurface": "#1f2a44",
+        "onSurfaceVariant": "#55607a",
+        "outline": "#9fb3d9a0",
+        "secondaryContainer": "#e3ebfb",
+        "onSecondaryContainer": "#1b3a8a",
+        "pen": "#2f5bd3",
+        "gridLine": "#9fb3d9",
+        "band": "#eef2fb",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "09:00",
+      "tokens": {
+        "background": "#fdfdf8",
+        "text": "#1f2a44",
+        "ink": "#1f2a44",
+        "margin": "#e35d5b",
+        "board": "#fdfdf8",
+        "primary": "#2f5bd3",
+        "onPrimary": "#ffffff",
+        "surface": "#ffffff",
+        "onSurface": "#1f2a44",
+        "onSurfaceVariant": "#55607a",
+        "outline": "#9fb3d9a0",
+        "secondaryContainer": "#e3ebfb",
+        "onSecondaryContainer": "#1b3a8a",
+        "pen": "#2f5bd3",
+        "gridLine": "#9fb3d9",
+        "band": "#eef2fb",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "17:00",
+      "tokens": {
+        "background": "#fdfdf8",
+        "text": "#1f2a44",
+        "ink": "#1f2a44",
+        "margin": "#e35d5b",
+        "board": "#fdfdf8",
+        "primary": "#2f5bd3",
+        "onPrimary": "#ffffff",
+        "surface": "#ffffff",
+        "onSurface": "#1f2a44",
+        "onSurfaceVariant": "#55607a",
+        "outline": "#9fb3d9a0",
+        "secondaryContainer": "#e3ebfb",
+        "onSecondaryContainer": "#1b3a8a",
+        "pen": "#2f5bd3",
+        "gridLine": "#9fb3d9",
+        "band": "#eef2fb",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "18:30",
+      "tokens": {
+        "background": "#fdfdf8",
+        "text": "#1f2a44",
+        "ink": "#1f2a44",
+        "margin": "#e35d5b",
+        "board": "#fdfdf8",
+        "primary": "#2f5bd3",
+        "onPrimary": "#ffffff",
+        "surface": "#ffffff",
+        "onSurface": "#1f2a44",
+        "onSurfaceVariant": "#55607a",
+        "outline": "#9fb3d9a0",
+        "secondaryContainer": "#e3ebfb",
+        "onSecondaryContainer": "#1b3a8a",
+        "pen": "#2f5bd3",
+        "gridLine": "#9fb3d9",
+        "band": "#eef2fb",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "19:45",
+      "tokens": {
+        "background": "#fdfdf8",
+        "text": "#1f2a44",
+        "ink": "#1f2a44",
+        "margin": "#e35d5b",
+        "board": "#fdfdf8",
+        "primary": "#2f5bd3",
+        "onPrimary": "#ffffff",
+        "surface": "#ffffff",
+        "onSurface": "#1f2a44",
+        "onSurfaceVariant": "#55607a",
+        "outline": "#9fb3d9a0",
+        "secondaryContainer": "#e3ebfb",
+        "onSecondaryContainer": "#1b3a8a",
+        "pen": "#2f5bd3",
+        "gridLine": "#9fb3d9",
+        "band": "#eef2fb",
+        "labelInk": "#1f2a44"
+      }
+    },
+    {
+      "at": "20:00",
+      "tokens": {
+        "background": "#23382e",
+        "text": "#f1eee4",
+        "ink": "#f1eee4",
+        "margin": "#f3a6a4",
+        "board": "#23382e",
+        "primary": "#f6e27a",
+        "onPrimary": "#23382e",
+        "surface": "#2b4437",
+        "onSurface": "#f1eee4",
+        "onSurfaceVariant": "#c5cbbd",
+        "outline": "#f1eee466",
+        "secondaryContainer": "#3a5546",
+        "onSecondaryContainer": "#f6f1df",
+        "pen": "#a9c8ff",
+        "gridLine": "#f1eee4",
+        "band": "#1d3027",
+        "labelInk": "#1f2a44"
+      }
+    }
+  ],
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "background": "#23382e",
+        "text": "#f1eee4",
+        "ink": "#f1eee4",
+        "margin": "#f3a6a4",
+        "board": "#23382e",
+        "primary": "#f6e27a",
+        "onPrimary": "#23382e",
+        "surface": "#2b4437",
+        "onSurface": "#f1eee4",
+        "onSurfaceVariant": "#c5cbbd",
+        "outline": "#f1eee466",
+        "secondaryContainer": "#3a5546",
+        "onSecondaryContainer": "#f6f1df",
+        "pen": "#a9c8ff",
+        "gridLine": "#f1eee4",
+        "band": "#1d3027",
+        "labelInk": "#1f2a44"
+      }
+    }
+  ],
+  "body": {
+    "top": 110,
+    "bottom": 66,
     "left": 46,
-    "top": 48,
-    "width": 230,
-    "height": 40
-   },
-   "z": -1,
-   "fill": "label",
-   "stroke": "ink@40%",
-   "strokeWidth": 1,
-   "radius": 4,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
+    "right": 26
   },
-  {
-   "type": "text",
-   "value": "{chapter.title}",
-   "anchor": "top",
-   "rect": {
-    "left": 56,
-    "top": 50,
-    "width": 214,
-    "height": 20
-   },
-   "size": 13,
-   "color": "ink",
-   "align": "start",
-   "z": 1,
-   "font": "sans",
-   "weight": 700
-  },
-  {
-   "type": "text",
-   "value": "Vở: {book.name}",
-   "anchor": "top",
-   "rect": {
-    "left": 56,
-    "top": 70,
-    "width": 214,
-    "height": 14
-   },
-   "size": 8.5,
-   "color": "muted",
-   "align": "start",
-   "z": 1,
-   "font": "sans"
-  },
-  {
-   "type": "image",
-   "src": "images/sun.png",
-   "fit": "contain",
-   "anchor": "top",
-   "rect": {
-    "right": 22,
-    "top": 42,
-    "width": 44,
-    "height": 44
-   },
-   "z": 1,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "image",
-   "src": "images/sun-chalk.png",
-   "fit": "contain",
-   "anchor": "top",
-   "rect": {
-    "right": 22,
-    "top": 42,
-    "width": 44,
-    "height": 44
-   },
-   "z": 1,
-   "when": {
-    "time": "20:00-05:30"
-   }
-  },
-  {
-   "type": "image",
-   "src": "images/sun-chalk.png",
-   "fit": "contain",
-   "anchor": "top",
-   "rect": {
-    "right": 22,
-    "top": 42,
-    "width": 44,
-    "height": 44
-   },
-   "z": 1,
-   "when": {
-    "dark": true,
-    "time": "05:30-20:00"
-   }
-  },
-  {
-   "type": "image",
-   "src": "images/star.png",
-   "fit": "contain",
-   "anchor": "bottom",
-   "rect": {
-    "right": 26,
-    "top": 10,
-    "width": 26,
-    "height": 26
-   },
-   "z": 1,
-   "when": {
-    "dark": false,
-    "time": "05:30-20:00",
-    "pages": "first"
-   }
-  },
-  {
-   "type": "text",
-   "value": "Trang {page.index}/{page.count}",
-   "anchor": "bottom",
-   "rect": {
-    "left": 46,
-    "top": 24,
-    "width": 160,
-    "height": 16
-   },
-   "size": 10,
-   "color": "muted",
-   "align": "start",
-   "z": 1,
-   "font": "sans"
-  },
-  {
-   "type": "text",
-   "value": "{percent(book.progress)}",
-   "anchor": "bottom",
-   "rect": {
-    "right": 60,
-    "top": 24,
-    "width": 80,
-    "height": 16
-   },
-   "size": 10,
-   "color": "muted",
-   "align": "end",
-   "z": 1,
-   "font": "sans"
+  "layers": [
+    {
+      "type": "image",
+      "src": "images/grid.png",
+      "fit": "crop",
+      "anchor": "page",
+      "rect": {},
+      "z": -3,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "texture",
+      "texture": "linen",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.0,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "texture",
+      "texture": "linen",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.25,
+      "when": {
+        "time": "20:00-05:30"
+      }
+    },
+    {
+      "type": "texture",
+      "texture": "linen",
+      "anchor": "page",
+      "rect": {},
+      "radius": 0,
+      "z": -2,
+      "opacity": 0.25,
+      "when": {
+        "dark": true,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/spiral.png",
+      "fit": "crop",
+      "anchor": "top",
+      "rect": {
+        "left": 0,
+        "right": 0,
+        "top": -8,
+        "height": 46
+      },
+      "z": 1,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "shape",
+      "anchor": "page",
+      "rect": {
+        "left": 34,
+        "top": 0,
+        "bottom": 0,
+        "width": 1.5
+      },
+      "z": -2,
+      "fill": "margin"
+    },
+    {
+      "type": "shape",
+      "anchor": "top",
+      "rect": {
+        "left": 46,
+        "top": 48,
+        "width": 230,
+        "height": 40
+      },
+      "z": -1,
+      "fill": "label",
+      "stroke": "ink@40%",
+      "strokeWidth": 1,
+      "radius": 4,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "text",
+      "value": "{chapter.title}",
+      "anchor": "top",
+      "rect": {
+        "left": 56,
+        "top": 50,
+        "width": 214,
+        "height": 20
+      },
+      "size": 13,
+      "color": "ink",
+      "align": "start",
+      "z": 1,
+      "font": "sans",
+      "weight": 700
+    },
+    {
+      "type": "text",
+      "value": "Vở: {book.name}",
+      "anchor": "top",
+      "rect": {
+        "left": 56,
+        "top": 70,
+        "width": 214,
+        "height": 14
+      },
+      "size": 8.5,
+      "color": "muted",
+      "align": "start",
+      "z": 1,
+      "font": "sans"
+    },
+    {
+      "type": "image",
+      "src": "images/sun.png",
+      "fit": "contain",
+      "anchor": "top",
+      "rect": {
+        "right": 22,
+        "top": 42,
+        "width": 44,
+        "height": 44
+      },
+      "z": 1,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/sun-chalk.png",
+      "fit": "contain",
+      "anchor": "top",
+      "rect": {
+        "right": 22,
+        "top": 42,
+        "width": 44,
+        "height": 44
+      },
+      "z": 1,
+      "when": {
+        "time": "20:00-05:30"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/sun-chalk.png",
+      "fit": "contain",
+      "anchor": "top",
+      "rect": {
+        "right": 22,
+        "top": 42,
+        "width": 44,
+        "height": 44
+      },
+      "z": 1,
+      "when": {
+        "dark": true,
+        "time": "05:30-20:00"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/star.png",
+      "fit": "contain",
+      "anchor": "bottom",
+      "rect": {
+        "right": 26,
+        "top": 10,
+        "width": 26,
+        "height": 26
+      },
+      "z": 1,
+      "when": {
+        "dark": false,
+        "time": "05:30-20:00",
+        "pages": "first"
+      }
+    },
+    {
+      "type": "text",
+      "value": "Trang {page.index}/{page.count}",
+      "anchor": "bottom",
+      "rect": {
+        "left": 46,
+        "top": 24,
+        "width": 160,
+        "height": 16
+      },
+      "size": 10,
+      "color": "muted",
+      "align": "start",
+      "z": 1,
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "value": "{percent(book.progress)}",
+      "anchor": "bottom",
+      "rect": {
+        "right": 60,
+        "top": 24,
+        "width": 80,
+        "height": 16
+      },
+      "size": 10,
+      "color": "muted",
+      "align": "end",
+      "z": 1,
+      "font": "sans"
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "bases": [
+      "Material3"
+    ],
+    "type": {
+      "display": {
+        "font": "cursive",
+        "weight": 700
+      },
+      "title": {
+        "font": "sans",
+        "weight": 800
+      },
+      "heading": {
+        "font": "sans",
+        "weight": 700
+      }
+    },
+    "global": {
+      "transition": "slide",
+      "motion": "gentle",
+      "press": "scale",
+      "ripple": "pen@18%"
+    },
+    "page": {
+      "fill": "linear-gradient(180deg, background, band)",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/grid.png",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "opacity": 0.9,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/grid.png",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "opacity": 0.18,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "bar.top": {
+        "fill": "background",
+        "height": 68,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/app_header_light.webp",
+            "fit": "crop",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_header_dark.webp",
+            "fit": "crop",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          },
+          {
+            "type": "shape",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 3,
+              "height": 1
+            },
+            "z": 1,
+            "fill": "margin@70%"
+          },
+          {
+            "type": "shape",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1
+            },
+            "z": 1,
+            "fill": "margin@70%"
+          }
+        ]
+      },
+      "bar.top:title": {
+        "text": {
+          "weight": 800
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "margin"
+        }
+      },
+      "control.iconButton": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "pen@45%"
+        },
+        "radius": "full",
+        "height": 36,
+        "content": "pen"
+      },
+      "surface.card": {
+        "fill": "surface",
+        "radius": 6,
+        "border": {
+          "width": 1,
+          "color": "outline"
+        },
+        "layers": [
+          {
+            "type": "shape",
+            "rect": {
+              "left": 8,
+              "top": 0,
+              "bottom": 0,
+              "width": 1.5
+            },
+            "z": -1,
+            "fill": "margin@75%"
+          },
+          {
+            "type": "image",
+            "src": "images/app_spiral_light.png",
+            "fit": "crop",
+            "rect": {
+              "left": 12,
+              "right": 12,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_spiral_dark.png",
+            "fit": "crop",
+            "rect": {
+              "left": 12,
+              "right": 12,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.dialog": {
+        "fill": "surface",
+        "radius": 8,
+        "border": {
+          "width": 1,
+          "color": "outline"
+        },
+        "layers": [
+          {
+            "type": "shape",
+            "rect": {
+              "left": 12,
+              "top": 0,
+              "bottom": 0,
+              "width": 1.5
+            },
+            "z": -1,
+            "fill": "margin@75%"
+          },
+          {
+            "type": "image",
+            "src": "images/app_spiral_light.png",
+            "fit": "crop",
+            "rect": {
+              "left": 16,
+              "right": 16,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_spiral_dark.png",
+            "fit": "crop",
+            "rect": {
+              "left": 16,
+              "right": 16,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/star.png",
+            "fit": "contain",
+            "rect": {
+              "right": 14,
+              "top": 16,
+              "width": 22,
+              "height": 22
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/star-chalk.png",
+            "fit": "contain",
+            "rect": {
+              "right": 14,
+              "top": 16,
+              "width": 22,
+              "height": 22
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.dialog:title": {
+        "text": {
+          "weight": 800
+        },
+        "content": "pen"
+      },
+      "surface.sheet": {
+        "fill": "surface",
+        "radius": [
+          16,
+          16,
+          0,
+          0
+        ],
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/app_spiral_light.png",
+            "fit": "crop",
+            "rect": {
+              "left": 20,
+              "right": 20,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/app_spiral_dark.png",
+            "fit": "crop",
+            "rect": {
+              "left": 20,
+              "right": 20,
+              "top": -9,
+              "height": 18
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.sheet:handle": {
+        "fill": "margin",
+        "radius": "full"
+      },
+      "surface.field": {
+        "fill": "surface",
+        "radius": 6,
+        "border": {
+          "width": 1,
+          "color": "pen@45%",
+          "style": "dashed"
+        },
+        "@focused": {
+          "border": {
+            "width": 1.5,
+            "color": "pen"
+          }
+        }
+      },
+      "control.button.primary": {
+        "fill": "primary",
+        "content": "onPrimary",
+        "radius": 8,
+        "shadow": 1,
+        "text": {
+          "weight": 700
+        }
+      },
+      "control.button.filled": {
+        "fill": "pen",
+        "content": "surface",
+        "radius": 8
+      },
+      "control.chip": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "pen@45%"
+        },
+        "radius": "full",
+        "@selected": {
+          "fill": "label",
+          "content": "labelInk",
+          "border": {
+            "width": 1,
+            "color": "pen"
+          }
+        }
+      },
+      "control.tile": {
+        "fill": "surface",
+        "radius": 8,
+        "border": {
+          "width": 1,
+          "color": "outline"
+        },
+        "@selected": {
+          "fill": "secondaryContainer",
+          "border": {
+            "width": 1.5,
+            "color": "pen"
+          }
+        }
+      },
+      "control.segment": {
+        "fill": "band",
+        "radius": 8,
+        "border": {
+          "width": 1,
+          "color": "outline"
+        }
+      },
+      "control.row": {
+        "icon": {
+          "color": "pen"
+        }
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "label",
+          "content": "labelInk"
+        }
+      },
+      "indicator.tab": {
+        "@selected": {
+          "variant": "underline",
+          "fill": "margin",
+          "height": 3,
+          "content": "pen"
+        }
+      },
+      "indicator.segment": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "label",
+          "content": "labelInk",
+          "radius": 6
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "weight": 800,
+          "color": "pen"
+        }
+      },
+      "separator.section:marker": {
+        "container": "replace",
+        "height": 16,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/star.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/star-chalk.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "separator.divider": {
+        "variant": "solid",
+        "fill": "gridLine@55%"
+      },
+      "toggle.switch:track": {
+        "@checked": {
+          "fill": "pen"
+        }
+      },
+      "value.progress:fill": {
+        "fill": "pen"
+      },
+      "value.slider:fill": {
+        "fill": "pen"
+      },
+      "value.circular": {
+        "height": 8
+      },
+      "value.circular:track": {
+        "fill": "gridLine@40%"
+      },
+      "media.cover": {
+        "radius": 3,
+        "shadow": 1
+      },
+      "media.cover:tag": {
+        "fill": "#1f2a44e6"
+      },
+      "media.avatar": {
+        "border": {
+          "width": 1.5,
+          "color": "pen"
+        }
+      },
+      "feedback.tag": {
+        "fill": "label",
+        "content": "labelInk",
+        "radius": 4
+      },
+      "feedback.toast": {
+        "fill": "ink",
+        "content": "background",
+        "radius": 8
+      }
+    }
   }
- ]
 }
