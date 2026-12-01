@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minApp": 1,
+  "minApp": 3,
   "id": "anh_dao",
   "version": 7,
   "name": {
@@ -22,7 +22,7 @@
     "petal": "#e78ea6",
     "muted": "ink@55%",
     "faint": "petal@35%",
-    "primary": "#c2567a",
+    "primary": "#b94f72",
     "onPrimary": "#ffffff",
     "surface": "#fffafb",
     "onSurface": "#3b2a30",
@@ -30,7 +30,7 @@
     "secondaryContainer": "#f9dce5",
     "onSecondaryContainer": "#5a2638",
     "outline": "#e78ea680",
-    "rose": "#c2567a",
+    "rose": "#b94f72",
     "band": "#f8e3e8"
   },
   "timeline": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minApp": 1,
+  "minApp": 3,
   "id": "khoi",
   "version": 3,
   "name": {
@@ -511,6 +511,10 @@
     "bases": [
       "Material3"
     ],
+    "tokens": {
+      "background": "ground",
+      "onBackground": "onSurface"
+    },
     "type": {
       "display": {
         "font": "mono",

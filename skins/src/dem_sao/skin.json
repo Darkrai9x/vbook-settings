@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minApp": 1,
+  "minApp": 3,
   "id": "dem_sao",
   "version": 3,
   "name": {
