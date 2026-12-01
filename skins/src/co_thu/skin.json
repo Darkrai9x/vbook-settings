@@ -955,6 +955,9 @@
           "color": "rule",
           "style": "double"
         }
+      },
+      "feedback.placeholder": {
+        "radius": 0
       }
     }
   }

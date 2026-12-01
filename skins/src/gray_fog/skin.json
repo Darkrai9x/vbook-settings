@@ -961,6 +961,9 @@
         "fill": "primary",
         "content": "onPrimary",
         "radius": 2
+      },
+      "feedback.placeholder": {
+        "radius": 2
       }
     }
   }

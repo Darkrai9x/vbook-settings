@@ -1135,6 +1135,9 @@
         "fill": "ink",
         "content": "paper",
         "radius": 3
+      },
+      "feedback.placeholder": {
+        "radius": 3
       }
     }
   }

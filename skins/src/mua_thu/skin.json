@@ -710,6 +710,9 @@
         "fill": "maple",
         "content": "onPrimary",
         "radius": 8
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

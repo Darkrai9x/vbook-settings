@@ -727,6 +727,9 @@
         "fill": "flame",
         "content": "onPrimary",
         "radius": "full"
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

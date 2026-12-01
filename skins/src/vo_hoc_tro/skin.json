@@ -957,6 +957,9 @@
         "fill": "ink",
         "content": "background",
         "radius": 8
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

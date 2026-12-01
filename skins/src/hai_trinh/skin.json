@@ -917,6 +917,10 @@
         "content": "paper",
         "shape": "cut",
         "radius": 6
+      },
+      "feedback.placeholder": {
+        "radius": 6,
+        "shape": "cut"
       }
     }
   }

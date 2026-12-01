@@ -742,6 +742,10 @@
         "content": "onPrimary",
         "shape": "cut",
         "radius": 6
+      },
+      "feedback.placeholder": {
+        "radius": 6,
+        "shape": "cut"
       }
     }
   }

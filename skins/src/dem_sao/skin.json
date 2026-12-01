@@ -766,6 +766,9 @@
         },
         "content": "onSurface",
         "radius": "full"
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

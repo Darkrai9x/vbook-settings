@@ -722,6 +722,9 @@
         "fill": "frost",
         "content": "onPrimary",
         "radius": "full"
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

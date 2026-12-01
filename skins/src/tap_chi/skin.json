@@ -954,6 +954,9 @@
             "fill": "accent"
           }
         ]
+      },
+      "feedback.placeholder": {
+        "radius": 0
       }
     }
   }

@@ -1076,6 +1076,9 @@
         "text": {
           "font": "mono"
         }
+      },
+      "feedback.placeholder": {
+        "radius": 4
       }
     }
   }

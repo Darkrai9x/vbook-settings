@@ -923,6 +923,9 @@
         },
         "shape": "cut",
         "radius": 6
+      },
+      "feedback.placeholder": {
+        "radius": 4
       }
     }
   }

@@ -907,6 +907,9 @@
         },
         "content": "primary",
         "radius": 0
+      },
+      "feedback.placeholder": {
+        "radius": 0
       }
     }
   }

@@ -998,6 +998,9 @@
         "fill": "primary",
         "content": "onPrimary",
         "radius": "full"
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   }

@@ -585,6 +585,9 @@
       "control.segment": {
         "fill": "secondaryContainer",
         "radius": "full"
+      },
+      "feedback.placeholder": {
+        "radius": 6
       }
     }
   },
