@@ -249,9 +249,9 @@ Biểu thức không có vòng lặp và không gán được. Biểu thức sai
 Kho là repo này: nguồn skin nằm trong `skins/src/<id>/`.
 
 1. Thêm thư mục skin vào `skins/src/` (có `skin.json` và `preview`) và tăng `version` nếu là bản sửa.
-2. Chạy `python3 skins/build.py`. Script đóng gói `skins/v2/<id>.zip`, chép ảnh xem trước vào `skins/v2/previews/` và viết lại `skins/v2/catalog.json`, danh sách app đọc qua `app_skin_catalog_url`.
+2. Chạy `python3 skins/build.py`. Script đóng gói `skins/<id>.zip`, chép ảnh xem trước vào `skins/previews/` và viết lại `skins/catalog.json`, danh sách app đọc qua `app_skin_catalog_url`.
 
-   `skins/catalog.json`, `skins/<id>.zip` và `skins/previews/` ở ngoài là bản cho app cũ (đọc qua `app_reader_skin_url`): giữ nguyên, script không ghi vào đó.
+   `skins/reader/` là bản cho app cũ (chỉ skin trang đọc, đọc qua `app_reader_skin_url`): giữ nguyên, script không ghi vào đó.
 3. Commit cả nguồn lẫn những gì script sinh ra.
 
 Ảnh dùng trong skin phải là ảnh tự làm, ảnh public domain hoặc CC0. Ghi nguồn trong `SOURCES.md` của skin. Không dùng ảnh hay logo có bản quyền của game, phim, truyện.

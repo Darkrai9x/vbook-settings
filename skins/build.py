@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Packages the skins under src/<id>/ for the store (`v2/`, the catalog with app skins).
+"""Packages the skins under src/<id>/ for the store: skins/<id>.zip, previews/, catalog.json, read
+by the app through `app_skin_catalog_url`.
 
-The packages at the top of skins/ (catalog.json, <id>.zip, previews/) are the ones older apps
-read through `app_reader_skin_url`: frozen, never written by this script. Newer apps read
-v2/catalog.json through `app_skin_catalog_url`.
+skins/reader/ holds the packages older apps read through `app_reader_skin_url` (reading page
+skins, from before the app group): frozen, never written by this script.
 
 Each src/<id>/ holds a skin.json (its "id" equal to the folder's name, "preview" a picture inside
 it) and the assets it names. Writes <id>.zip (the folder's contents, skin.json at the top),
@@ -17,9 +17,9 @@ import shutil
 import sys
 import zipfile
 
-BASE_URL = "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/"
+BASE_URL = "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/"
 ROOT = pathlib.Path(__file__).resolve().parent
-OUT = ROOT / "v2"
+OUT = ROOT
 SKIP = {".DS_Store", "Thumbs.db"}
 
 
