@@ -1,0 +1,424 @@
+{
+  "skins": [
+    {
+      "id": "anh_dao",
+      "name": {
+        "en": "Sakura",
+        "vi": "Anh đào"
+      },
+      "description": {
+        "en": "Cherry blossom season: a flowering branch over the title, petals drifting down the page; pale pink by day, plum-dark yozakura by night.",
+        "vi": "Mùa hoa anh đào: cành hoa trên tiêu đề, cánh hoa rơi khắp trang; hồng phấn ban ngày, đêm ngắm hoa tím mận ban đêm."
+      },
+      "author": "vBook",
+      "version": 7,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/anh_dao.jpg?v=7",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/anh_dao.zip?v=7",
+      "size": 101922,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "art_deco",
+      "name": {
+        "en": "Art Deco",
+        "vi": "Art Deco"
+      },
+      "description": {
+        "en": "Jazz-age glamour: a gold sunburst over a black masthead, stepped corners and chevron rules; ivory by day, onyx by night.",
+        "vi": "Phong cách thập niên 20: quạt nắng vàng trên tiêu đề đen, góc bậc thang và đường kẻ chevron; ngà voi ban ngày, đá onyx ban đêm."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/art_deco.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/art_deco.zip?v=3",
+      "size": 207855,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "co_thu",
+      "name": {
+        "en": "Old Tome",
+        "vi": "Cổ thư"
+      },
+      "description": {
+        "en": "A thread-bound book on mulberry paper: a double frame, the chapter set in the margin and a cinnabar seal on each opening page.",
+        "vi": "Sách đóng chỉ trên giấy dó: khung viền đôi, tên chương canh giữa và dấu son đỏ ở trang mở đầu mỗi chương."
+      },
+      "author": "vBook",
+      "version": 4,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/co_thu.jpg?v=4",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/co_thu.zip?v=4",
+      "size": 240840,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "dem_sao",
+      "name": {
+        "en": "Starlit Sky",
+        "vi": "Tinh không"
+      },
+      "description": {
+        "en": "Read under the stars: the sky turns from blue hour to deep night, each chapter has its constellation and its phase of the moon.",
+        "vi": "Đọc dưới bầu trời sao: trời đổi từ giờ xanh đến đêm sâu, mỗi chương một chòm sao và một tuần trăng."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/dem_sao.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/dem_sao.zip?v=3",
+      "size": 190838,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "dong",
+      "name": {
+        "en": "Winter",
+        "vi": "Đông · Tuyết"
+      },
+      "description": {
+        "en": "A snowy pine forest along the head of the page, flakes falling past the text; frost blue by day, a still starlit cold by night.",
+        "vi": "Rừng thông phủ tuyết đầu trang, bông tuyết rơi qua trang chữ; xanh băng ban ngày, đêm đông lặng lẽ."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/dong.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/dong.zip?v=3",
+      "size": 186763,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "dong_bo",
+      "name": {
+        "en": "Red Sync",
+        "vi": "Đồng bộ đỏ"
+      },
+      "description": {
+        "en": "A crimson cockpit HUD: hazard stripes, an orbit dial, a sync gauge that fills with the chapter and a nine-bar signal that changes each page. Inspired by Archive's 赤色同步; no characters.",
+        "vi": "Buồng lái HUD đỏ thẫm: vạch cảnh báo, vòng quỹ đạo, thanh đồng bộ đầy dần theo chương và sóng 9 cột đổi mỗi trang. Cảm hứng từ 赤色同步 của Archive; không dùng nhân vật."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/dong_bo.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/dong_bo.zip?v=3",
+      "size": 164758,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "gray_fog",
+      "name": {
+        "en": "Above the Gray Fog",
+        "vi": "Trên màn sương xám"
+      },
+      "description": {
+        "en": "Lord of the Mysteries tarot: a Rider–Waite card per chapter, a footer of cards and paper whose tone follows the time of day.",
+        "vi": "Quỷ Bí Chi Chủ – tarot: mỗi chương một lá Rider–Waite, dải lá bài cuối trang, giấy đổi sắc theo giờ trong ngày."
+      },
+      "author": "vBook",
+      "version": 5,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/gray_fog.jpg?v=5",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/gray_fog.zip?v=5",
+      "size": 827232,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "ha",
+      "name": {
+        "en": "Summer",
+        "vi": "Hạ · Phượng vĩ"
+      },
+      "description": {
+        "en": "School's out: flame-tree blossoms over the title, a bright sun, sea waves along the foot of the page; a warm night breeze after dark.",
+        "vi": "Mùa hè học trò: cành phượng đỏ trên tiêu đề, nắng vàng rực, sóng biển dưới chân trang; ban đêm là gió biển mát."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/ha.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/ha.zip?v=3",
+      "size": 204122,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "hai_trinh",
+      "name": {
+        "en": "Ship's Log",
+        "vi": "Nhật ký hải trình"
+      },
+      "description": {
+        "en": "A captain's log on a sea chart: rhumb lines, a compass rose, a position for every chapter; by lantern light at night.",
+        "vi": "Nhật ký thuyền trưởng trên hải đồ: đường la bàn, hoa gió, mỗi chương một toạ độ; đêm xuống đọc dưới ánh đèn bão."
+      },
+      "author": "vBook",
+      "version": 4,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/hai_trinh.jpg?v=4",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/hai_trinh.zip?v=4",
+      "size": 264547,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "halloween",
+      "name": {
+        "en": "Halloween",
+        "vi": "Halloween"
+      },
+      "description": {
+        "en": "A haunted night: a harvest moon with bats, carved pumpkins, a cobweb in the corner and pale text on purple dusk.",
+        "vi": "Đêm ma quái: trăng mùa gặt cùng đàn dơi, bí ngô khắc mặt, mạng nhện ở góc và chữ sáng trên nền tím hoàng hôn."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/halloween.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/halloween.zip?v=3",
+      "size": 178171,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "hoa_tien",
+      "name": {
+        "en": "Gilded Letter",
+        "vi": "Hoa tiên dát vàng"
+      },
+      "description": {
+        "en": "Gold-edged letter paper: scrolled corners, a peony cameo from an 1868 botanical plate and a florilegium masthead. After Archive's 鎏金花笺.",
+        "vi": "Giấy viết thư viền vàng: góc hoa văn cuộn, huy hiệu mẫu đơn từ tranh thực vật 1868 và tiêu đề kiểu sổ hoa. Port từ 鎏金花笺 của Archive."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/hoa_tien.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/hoa_tien.zip?v=3",
+      "size": 128759,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "khoi",
+      "name": {
+        "en": "Pixel Realm",
+        "vi": "Thế giới khối"
+      },
+      "description": {
+        "en": "A blocky adventure: a pixel sky whose sun and moon cross with the hours, a hotbar that steps with the pages, a level bar for the chapter. Inspired by Archive's sandbox template; all art drawn anew.",
+        "vi": "Phiêu lưu thế giới khối: trời pixel có mặt trời, mặt trăng chạy theo giờ, hotbar đổi ô theo trang, thanh cấp độ theo chương. Lấy cảm hứng từ mẫu sandbox của Archive; toàn bộ hình vẽ mới."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/khoi.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/khoi.zip?v=3",
+      "size": 83126,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "mua_thu",
+      "name": {
+        "en": "Golden Autumn",
+        "vi": "Thu vàng"
+      },
+      "description": {
+        "en": "Maple leaves turning amber and crimson in the corner, a few drifting down the page; warm parchment by day, a fireside brown by night.",
+        "vi": "Lá phong chuyển màu hổ phách và đỏ son ở góc trang, vài chiếc rơi khắp trang; giấy ấm ban ngày, nâu lò sưởi ban đêm."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/mua_thu.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/mua_thu.zip?v=3",
+      "size": 133929,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "ngay_xanh",
+      "name": {
+        "en": "Blue Day",
+        "vi": "Ngày xanh"
+      },
+      "description": {
+        "en": "A cartoon sky: round clouds, a big sun by day and a crescent among stars at night, a soft white card for the text. Inspired by Archive's 未来口袋; no characters.",
+        "vi": "Bầu trời hoạt hình: mây tròn, mặt trời to ban ngày, trăng khuyết giữa sao ban đêm, thẻ trắng mềm cho chữ. Cảm hứng từ 未来口袋 của Archive; không dùng nhân vật."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/ngay_xanh.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/ngay_xanh.zip?v=3",
+      "size": 89592,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "noel",
+      "name": {
+        "en": "Christmas",
+        "vi": "Giáng sinh"
+      },
+      "description": {
+        "en": "A pine garland hung with baubles, holly in the corners and soft snow; cream and berry red by day, a deep pine-green night.",
+        "vi": "Dây thông treo quả châu, lá nhựa ruồi ở góc và tuyết rơi nhẹ; kem và đỏ quả mọng ban ngày, đêm xanh rừng thông."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/noel.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/noel.zip?v=3",
+      "size": 154642,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "tap_chi",
+      "name": {
+        "en": "Magazine",
+        "vi": "Tạp chí"
+      },
+      "description": {
+        "en": "An editorial layout: an opening spread with a geometric mark and a big headline, running heads and folios after. After Archive's 书刊.",
+        "vi": "Dàn trang kiểu tạp chí: trang mở đầu có hình hoạ hình học và tít lớn, các trang sau có running head và số trang. Port từ 书刊 của Archive."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/tap_chi.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/tap_chi.zip?v=3",
+      "size": 130460,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "terminal",
+      "name": {
+        "en": "Terminal",
+        "vi": "Terminal"
+      },
+      "description": {
+        "en": "A CRT console: green phosphor by day, amber at night, scanlines and a status bar.",
+        "vi": "Màn hình CRT cổ: chữ xanh lục ban ngày, hổ phách ban đêm, vạch quét và thanh trạng thái."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/terminal.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/terminal.zip?v=3",
+      "size": 109564,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "thuy_mac",
+      "name": {
+        "en": "Ink Wash",
+        "vi": "Thủy mặc"
+      },
+      "description": {
+        "en": "A Chinese ink landscape: misty ridges and pines across the head of the page, a vermilion sun, a carved seal; rice paper by day, ink-dark by night.",
+        "vi": "Tranh thủy mặc: núi sương và rặng thông đầu trang, mặt trời son, triện khắc; giấy dó ban ngày, mực đêm ban đêm."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/thuy_mac.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/thuy_mac.zip?v=3",
+      "size": 248241,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "vo_hoc_tro",
+      "name": {
+        "en": "School Notebook",
+        "vi": "Vở học trò"
+      },
+      "description": {
+        "en": "A spiral-bound grid notebook with a red margin and pen doodles by day; at night it turns into a chalk blackboard.",
+        "vi": "Vở ô li gáy lò xo, lề đỏ và hình vẽ bút bi ban ngày; ban đêm hoá thành bảng đen phấn trắng."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/vo_hoc_tro.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/vo_hoc_tro.zip?v=3",
+      "size": 135148,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
+      "id": "xuan",
+      "name": {
+        "en": "Spring Festival",
+        "vi": "Xuân · Tết"
+      },
+      "description": {
+        "en": "Lunar New Year: yellow apricot blossoms (mai), red lanterns with 福, gold trim; warm cream by day, lacquer red by night.",
+        "vi": "Tết Nguyên Đán: cành mai vàng, đèn lồng đỏ chữ 福, viền vàng; kem ấm ban ngày, đỏ sơn mài ban đêm."
+      },
+      "author": "vBook",
+      "version": 3,
+      "minApp": 1,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/previews/xuan.jpg?v=3",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/v2/xuan.zip?v=3",
+      "size": 150227,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    }
+  ]
+}
