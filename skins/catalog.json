@@ -14,8 +14,9 @@
       "version": 7,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/anh_dao.jpg?v=7",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/anh_dao_app.jpg?v=7",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/anh_dao.zip?v=7",
-      "size": 101922,
+      "size": 134193,
       "scopes": [
         "reader",
         "app"
@@ -35,8 +36,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/art_deco.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/art_deco_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/art_deco.zip?v=3",
-      "size": 207855,
+      "size": 242910,
       "scopes": [
         "reader",
         "app"
@@ -56,8 +58,9 @@
       "version": 4,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/co_thu.jpg?v=4",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/co_thu_app.jpg?v=4",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/co_thu.zip?v=4",
-      "size": 240840,
+      "size": 283291,
       "scopes": [
         "reader",
         "app"
@@ -77,8 +80,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dem_sao.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dem_sao_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/dem_sao.zip?v=3",
-      "size": 190838,
+      "size": 237011,
       "scopes": [
         "reader",
         "app"
@@ -98,8 +102,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dong.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dong_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/dong.zip?v=3",
-      "size": 186763,
+      "size": 218791,
       "scopes": [
         "reader",
         "app"
@@ -119,8 +124,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dong_bo.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/dong_bo_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/dong_bo.zip?v=3",
-      "size": 164758,
+      "size": 195518,
       "scopes": [
         "reader",
         "app"
@@ -140,8 +146,9 @@
       "version": 5,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/gray_fog.jpg?v=5",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/gray_fog_app.jpg?v=5",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/gray_fog.zip?v=5",
-      "size": 827232,
+      "size": 863122,
       "scopes": [
         "reader",
         "app"
@@ -161,8 +168,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/ha.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/ha_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/ha.zip?v=3",
-      "size": 204122,
+      "size": 238903,
       "scopes": [
         "reader",
         "app"
@@ -182,8 +190,9 @@
       "version": 4,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/hai_trinh.jpg?v=4",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/hai_trinh_app.jpg?v=4",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/hai_trinh.zip?v=4",
-      "size": 264547,
+      "size": 314844,
       "scopes": [
         "reader",
         "app"
@@ -203,8 +212,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/halloween.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/halloween_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/halloween.zip?v=3",
-      "size": 178171,
+      "size": 209676,
       "scopes": [
         "reader",
         "app"
@@ -224,8 +234,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/hoa_tien.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/hoa_tien_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/hoa_tien.zip?v=3",
-      "size": 128759,
+      "size": 161438,
       "scopes": [
         "reader",
         "app"
@@ -245,8 +256,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/khoi.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/khoi_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/khoi.zip?v=3",
-      "size": 83126,
+      "size": 131277,
       "scopes": [
         "reader",
         "app"
@@ -266,8 +278,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/mua_thu.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/mua_thu_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/mua_thu.zip?v=3",
-      "size": 133929,
+      "size": 167897,
       "scopes": [
         "reader",
         "app"
@@ -287,8 +300,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/ngay_xanh.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/ngay_xanh_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/ngay_xanh.zip?v=3",
-      "size": 89592,
+      "size": 123553,
       "scopes": [
         "reader",
         "app"
@@ -308,8 +322,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/noel.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/noel_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/noel.zip?v=3",
-      "size": 154642,
+      "size": 194358,
       "scopes": [
         "reader",
         "app"
@@ -329,8 +344,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tap_chi.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tap_chi_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/tap_chi.zip?v=3",
-      "size": 130460,
+      "size": 162088,
       "scopes": [
         "reader",
         "app"
@@ -350,8 +366,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/terminal.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/terminal_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/terminal.zip?v=3",
-      "size": 109564,
+      "size": 151085,
       "scopes": [
         "reader",
         "app"
@@ -371,8 +388,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/thuy_mac.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/thuy_mac_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/thuy_mac.zip?v=3",
-      "size": 248241,
+      "size": 291689,
       "scopes": [
         "reader",
         "app"
@@ -392,8 +410,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/vo_hoc_tro.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/vo_hoc_tro_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/vo_hoc_tro.zip?v=3",
-      "size": 135148,
+      "size": 191742,
       "scopes": [
         "reader",
         "app"
@@ -413,8 +432,9 @@
       "version": 3,
       "minApp": 1,
       "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/xuan.jpg?v=3",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/xuan_app.jpg?v=3",
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/xuan.zip?v=3",
-      "size": 150227,
+      "size": 184710,
       "scopes": [
         "reader",
         "app"

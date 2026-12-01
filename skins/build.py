@@ -31,6 +31,10 @@ def package(src: pathlib.Path) -> dict:
     preview = src / skin.get("preview", "")
     if not skin.get("preview") or not preview.is_file():
         sys.exit(f"{src}: no preview picture")
+    # A skin dressing the app shows the app in it where app skins are picked.
+    app_preview = src / skin.get("appPreview", "")
+    if isinstance(skin.get("app"), dict) and (not skin.get("appPreview") or not app_preview.is_file()):
+        sys.exit(f"{src}: an app skin without its appPreview picture")
     OUT.mkdir(exist_ok=True)
     target = OUT / f"{skin_id}.zip"
     # Fixed dates and order: an unchanged skin packs to the same bytes, so git sees no change.
@@ -44,6 +48,9 @@ def package(src: pathlib.Path) -> dict:
     previews.mkdir(exist_ok=True)
     preview_name = f"{skin_id}{preview.suffix}"
     shutil.copyfile(preview, previews / preview_name)
+    app_preview_name = f"{skin_id}_app{app_preview.suffix}" if skin.get("appPreview") else ""
+    if app_preview_name:
+        shutil.copyfile(app_preview, previews / app_preview_name)
     return {
         "id": skin_id,
         "name": skin.get("name", {}),
@@ -52,6 +59,8 @@ def package(src: pathlib.Path) -> dict:
         "version": skin.get("version", 1),
         "minApp": skin.get("minApp", 1),
         "preview": BASE_URL + "previews/" + preview_name + f"?v={skin.get('version', 1)}",
+        # Older apps ignore the key.
+        **({"appPreview": BASE_URL + "previews/" + app_preview_name + f"?v={skin.get('version', 1)}"} if app_preview_name else {}),
         "url": BASE_URL + f"{skin_id}.zip?v={skin.get('version', 1)}",
         "size": target.stat().st_size,
         # What it dresses: the reading page (its layers / body at the top level or a `reader` group,

@@ -9,6 +9,7 @@
   },
   "author": "vBook",
   "preview": "preview.jpg",
+  "appPreview": "preview_app.jpg",
   "description": {
     "en": "A CRT console: green phosphor by day, amber at night, scanlines and a status bar.",
     "vi": "Màn hình CRT cổ: chữ xanh lục ban ngày, hổ phách ban đêm, vạch quét và thanh trạng thái."
