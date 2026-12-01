@@ -331,6 +331,28 @@
       ]
     },
     {
+      "id": "pixel",
+      "name": {
+        "en": "Pixel",
+        "vi": "Pixel"
+      },
+      "description": {
+        "en": "8-bit adventure: a brick-lined sky over the title, a pixel-framed page with a hard shadow, hills and a level bar at the foot; a night level in dark mode.",
+        "vi": "Phiêu lưu 8-bit: trời và hàng gạch trên tiêu đề, trang giấy viền pixel đổ bóng cứng, đồi cỏ và thanh màn chơi ở chân trang; màn đêm khi bật chế độ tối."
+      },
+      "author": "vBook",
+      "version": 1,
+      "minApp": 3,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/pixel.jpg?v=1",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/pixel_app.jpg?v=1",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/pixel.zip?v=1",
+      "size": 123228,
+      "scopes": [
+        "reader",
+        "app"
+      ]
+    },
+    {
       "id": "tap_chi",
       "name": {
         "en": "Magazine",
