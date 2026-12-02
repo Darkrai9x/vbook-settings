@@ -407,12 +407,12 @@
         "vi": "Tết thanh thoát: cành đào nét mảnh treo bao lì xì, pháo hoa nét mảnh, bánh chưng; hồng phấn dịu ban ngày, gỗ hồng ban đêm, kèm bộ icon Tết."
       },
       "author": "vBook",
-      "version": 4,
+      "version": 5,
       "minApp": 3,
-      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tet.jpg?v=4",
-      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tet_app.jpg?v=4",
-      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/tet.zip?v=4",
-      "size": 246366,
+      "preview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tet.jpg?v=5",
+      "appPreview": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/previews/tet_app.jpg?v=5",
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/skins/tet.zip?v=5",
+      "size": 245790,
       "scopes": [
         "app"
       ]
