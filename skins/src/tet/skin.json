@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "tet",
+  "version": 4,
+  "name": {
+    "en": "Tet Blossom",
+    "vi": "Tết Hoa Đào"
+  },
+  "description": {
+    "en": "Lunar New Year, light and airy: a fine peach-blossom branch with a red envelope hung on it, thin-line fireworks, a bánh chưng; soft blush by day, rosewood at night, and a Tết icon set.",
+    "vi": "Tết thanh thoát: cành đào nét mảnh treo bao lì xì, pháo hoa nét mảnh, bánh chưng; hồng phấn dịu ban ngày, gỗ hồng ban đêm, kèm bộ icon Tết."
+  },
+  "author": "vBook",
+  "preview": "preview.jpg",
+  "tokens": {
+    "primary": "#c73a55",
+    "onPrimary": "#ffffff",
+    "background": "#fff6f3",
+    "bg2": "#fdebe6",
+    "surface": "#ffffff",
+    "onSurface": "#4a2028",
+    "onSurfaceVariant": "#88525d",
+    "outline": "#efc3ca",
+    "rose": "#ebb4bd",
+    "petal": "#f6b8c6",
+    "gold": "#d2a24c",
+    "crimson": "#b3122f",
+    "blush": "#fbe0e5",
+    "onBlush": "#9b2540"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ff8aa0",
+        "onPrimary": "#3a0d17",
+        "background": "#241015",
+        "bg2": "#2c131a",
+        "surface": "#311820",
+        "onSurface": "#fbe4e8",
+        "onSurfaceVariant": "#d8aab3",
+        "outline": "#6e3442",
+        "rose": "#8e4656",
+        "petal": "#ff9fb3",
+        "gold": "#e8c06a",
+        "crimson": "#ff3d6b",
+        "blush": "#55212f",
+        "onBlush": "#ffd9e0"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "Flat"
+    ],
+    "type": {
+      "title": {
+        "font": "serif",
+        "weight": 600,
+        "letterSpacing": 0.3
+      }
+    },
+    "page": {
+      "fill": "linear-gradient(180deg, background, bg2)",
+      "layers": [
+        {
+          "type": "group",
+          "repeat": 9,
+          "z": -1,
+          "layers": [
+            {
+              "type": "shape",
+              "shape": "circle",
+              "fill": "petal@30%",
+              "rect": {
+                "left": "{(i * 131) % 370}",
+                "top": "{140 + (i * 89) % 600}",
+                "width": "{5 + i % 3 * 2}",
+                "height": "{4 + i % 2 * 2}"
+              }
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "images/banhchung.png",
+          "fit": "contain",
+          "z": -1,
+          "rect": {
+            "left": 14,
+            "bottom": 104,
+            "width": 44,
+            "height": 44
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/lixi.png",
+          "fit": "contain",
+          "z": -1,
+          "rect": {
+            "left": 60,
+            "bottom": 104,
+            "width": 21,
+            "height": 28
+          }
+        }
+      ]
+    },
+    "components": {
+      "bar.top": {
+        "fill": "linear-gradient(180deg, bg2, background)",
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/fine_fireworks_light.png",
+            "fit": "contain",
+            "rect": {
+              "right": 196,
+              "top": -4,
+              "width": 62,
+              "height": 62
+            },
+            "when": {
+              "dark": false
+            },
+            "z": -1,
+            "opacity": 0.9
+          },
+          {
+            "type": "image",
+            "src": "images/fine_fireworks_dark.png",
+            "fit": "contain",
+            "rect": {
+              "right": 196,
+              "top": -4,
+              "width": 62,
+              "height": 62
+            },
+            "when": {
+              "dark": true
+            },
+            "z": -1,
+            "opacity": 0.9
+          },
+          {
+            "type": "image",
+            "src": "images/sprig_light.png",
+            "fit": "contain",
+            "rect": {
+              "right": -8,
+              "top": -4,
+              "width": 200,
+              "height": 116
+            },
+            "when": {
+              "dark": false
+            },
+            "z": -1
+          },
+          {
+            "type": "image",
+            "src": "images/sprig_dark.png",
+            "fit": "contain",
+            "rect": {
+              "right": -8,
+              "top": -4,
+              "width": 200,
+              "height": 116
+            },
+            "when": {
+              "dark": true
+            },
+            "z": -1
+          },
+          {
+            "type": "shape",
+            "fill": "gold@80%",
+            "z": -1,
+            "rect": {
+              "right": 61,
+              "top": 34,
+              "width": 1,
+              "height": 10
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/lixi.png",
+            "fit": "contain",
+            "z": -1,
+            "rect": {
+              "right": 52,
+              "top": 44,
+              "width": 18,
+              "height": 24
+            }
+          },
+          {
+            "type": "shape",
+            "fill": "rose@50%",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1
+            },
+            "z": 1
+          }
+        ]
+      },
+      "surface.card": {
+        "radius": 16,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "rose@45%"
+        }
+      },
+      "surface.dialog": {
+        "radius": 22,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "rose@60%"
+        }
+      },
+      "control": {
+        "radius": "full"
+      },
+      "control.button.primary": {
+        "fill": "blush",
+        "content": "onBlush"
+      },
+      "control.fab": {
+        "fill": "blush",
+        "content": "onBlush"
+      },
+      "control.chip": {
+        "border": {
+          "width": 1,
+          "color": "rose@70%"
+        },
+        "@selected": {
+          "fill": "blush",
+          "content": "onBlush",
+          "border": {
+            "width": 1,
+            "color": "blush"
+          }
+        }
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "tint",
+          "fill": "blush",
+          "content": "onBlush"
+        }
+      },
+      "indicator.tab": {
+        "@selected": {
+          "variant": "underline",
+          "fill": "primary",
+          "height": 2,
+          "content": "primary"
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "font": "serif",
+          "weight": 600
+        }
+      },
+      "separator.section:marker": {
+        "fill": "gold",
+        "height": 6,
+        "radius": "full"
+      },
+      "value.progress:fill": {
+        "fill": "primary@85%"
+      },
+      "value.progress:head": {
+        "fill": "gold",
+        "height": 8
+      },
+      "value.streak:segment": {
+        "@checked": {
+          "fill": "primary"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "radius": "full",
+        "border": {
+          "width": 1,
+          "color": "rose@40%"
+        }
+      },
+      "bar.bottom:center": {
+        "fill": "blush",
+        "content": "onBlush"
+      },
+      "media.greeting": {
+        "container": "replace",
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/fine_fireworks_light.png",
+            "fit": "contain",
+            "rect": {},
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/fine_fireworks_dark.png",
+            "fit": "contain",
+            "rect": {},
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "feedback.tag": {
+        "fill": "blush",
+        "content": "onBlush"
+      },
+      "toggle.switch:track": {
+        "fill": "bg2",
+        "border": {
+          "width": 1,
+          "color": "rose"
+        },
+        "height": 28,
+        "minWidth": 48,
+        "@checked": {
+          "fill": "rose",
+          "border": {
+            "width": 1,
+            "color": "rose"
+          }
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "rose",
+        "height": 20,
+        "@checked": {
+          "fill": "#ffffff",
+          "layers": [
+            {
+              "type": "group",
+              "repeat": 5,
+              "layers": [
+                {
+                  "type": "shape",
+                  "shape": "circle",
+                  "fill": "primary",
+                  "rect": {
+                    "left": "{10 + 4.2 * sin(i * 1.2566) - 2.6}",
+                    "top": "{10 - 4.2 * sin(i * 1.2566 + 1.5708) - 2.6}",
+                    "width": 5.2,
+                    "height": 5.2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "shape",
+              "shape": "circle",
+              "fill": "gold",
+              "rect": {
+                "width": 4,
+                "height": 4
+              }
+            }
+          ]
+        }
+      },
+      "control.row": {
+        "icon": {
+          "color": "primary"
+        }
+      }
+    }
+  },
+  "appPreview": "preview_app.jpg"
+}

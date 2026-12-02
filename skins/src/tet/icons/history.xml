@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000" android:pathData="M6.4,15.65L5.66,13.89L5.41,12.1L5.61,10.31L6.26,8.63L7.31,7.17L8.69,6.02L10.32,5.25L12.09,4.92L13.88,5.04L15.59,5.62L17.1,6.6L18.31,7.93L19.15,9.53L19.56,11.28L19.51,13.08L19.01,14.81L18.1,16.36L16.82,17.63L15.26,18.53L13.53,19.02L11.73,19.05L9.98,18.63L8.39,17.78L6.98,16.48L5.76,17.8L7.34,19.26L9.33,20.32L11.53,20.85L13.79,20.81L15.97,20.2L17.92,19.07L19.53,17.47L20.68,15.53L21.3,13.36L21.36,11.09L20.85,8.89L19.8,6.89L18.27,5.22L16.38,3.98L14.24,3.26L11.98,3.11L9.76,3.52L7.71,4.49L5.98,5.93L4.66,7.77L3.85,9.88L3.59,12.13L3.91,14.37L4.74,16.35Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M2.55,9.87L4.14,14.41L8.45,12.32L7.75,10.88L5.06,12.19L4.05,9.33Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M2.5,9.6a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M3.8,13.3a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M7.3,11.6a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M11.7,7.5L11.7,12.44L15.17,14.67L16.03,13.33L13.3,11.56L13.3,7.5Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M11.7,7.5a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M11.7,12a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M14.8,14a0.8,0.8 0 1,1 1.6,0a0.8,0.8 0 1,1 -1.6,0Z"/>
+    <path android:fillColor="#FF000000" android:pathData="M11.9,11.3a0.6,0.6 0 1,1 1.2,0a0.6,0.6 0 1,1 -1.2,0ZM12.57,11.78a0.6,0.6 0 1,1 1.2,0a0.6,0.6 0 1,1 -1.2,0ZM12.31,12.57a0.6,0.6 0 1,1 1.2,0a0.6,0.6 0 1,1 -1.2,0ZM11.49,12.57a0.6,0.6 0 1,1 1.2,0a0.6,0.6 0 1,1 -1.2,0ZM11.23,11.78a0.6,0.6 0 1,1 1.2,0a0.6,0.6 0 1,1 -1.2,0Z"/>
+</vector>
