@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "volt",
+  "version": 2,
+  "name": {
+    "en": "Volt",
+    "vi": "Volt"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#151515",
+    "onPrimary": "#d9f99d",
+    "background": "#f6f6f1",
+    "surface": "#ffffff",
+    "onSurface": "#151515",
+    "onSurfaceVariant": "#6e6e68",
+    "line": "#e6e6df",
+    "lime": "#d9f99d"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#c6f432",
+        "onPrimary": "#000000",
+        "background": "#000000",
+        "surface": "#121212",
+        "onSurface": "#f2f2f2",
+        "onSurfaceVariant": "#8c8c8c",
+        "line": "#222222",
+        "lime": "#c6f432"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "bases": [
+      "Material3"
+    ],
+    "type": {
+      "title": {
+        "weight": 800,
+        "letterSpacing": -1
+      }
+    },
+    "components": {
+      "surface.card": {
+        "radius": 20,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "line"
+        }
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "lime",
+          "content": "#151515"
+        }
+      },
+      "control.chip": {
+        "@selected": {
+          "fill": "lime",
+          "content": "#151515"
+        }
+      },
+      "bar.top": {
+        "fill": "surface",
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "primary",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 2
+            },
+            "z": 1
+          }
+        ]
+      }
+    },
+    "page": {
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/grid_light.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 300
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/grid_dark.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 300
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    }
+  }
+}

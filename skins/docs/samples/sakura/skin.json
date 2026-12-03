@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "sakura",
+  "version": 4,
+  "name": {
+    "en": "Sakura",
+    "vi": "Anh đào"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#d13f74",
+    "background": "#fff5f7",
+    "surface": "#ffffff",
+    "onSurface": "#3a1a26",
+    "onSurfaceVariant": "#8a5a6a",
+    "petal": "#f7a1bb",
+    "branch": "#6b3b2b"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ff8fb1",
+        "onPrimary": "#3a1a26",
+        "background": "#2b1620",
+        "surface": "#3a2230",
+        "onSurface": "#fbe3ea",
+        "onSurfaceVariant": "#c79aaa",
+        "petal": "#ff9ebd",
+        "branch": "#8a5a48"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "Flat"
+    ],
+    "type": {
+      "title": {
+        "font": "serif",
+        "weight": 600
+      }
+    },
+    "page": {
+      "layers": [
+        {
+          "type": "group",
+          "repeat": 18,
+          "z": -1,
+          "layers": [
+            {
+              "type": "shape",
+              "shape": "circle",
+              "fill": "petal@35%",
+              "rect": {
+                "left": "{(i * 113) % 380}",
+                "top": "{(i * 71) % 760}",
+                "width": "{8 + i % 4 * 3}",
+                "height": "{6 + i % 3 * 2}"
+              }
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "images/branch_light.png",
+          "fit": "crop",
+          "rect": {
+            "top": 200,
+            "right": 0,
+            "width": 140,
+            "height": 172
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          },
+          "opacity": 0.85
+        },
+        {
+          "type": "image",
+          "src": "images/branch_dark.png",
+          "fit": "crop",
+          "rect": {
+            "top": 200,
+            "right": 0,
+            "width": 140,
+            "height": 172
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          },
+          "opacity": 0.85
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 22,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "petal@60%"
+        },
+        "layers": [
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "petal",
+            "z": 1,
+            "rect": {
+              "right": 4,
+              "top": -6,
+              "width": 14,
+              "height": 14
+            }
+          },
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "primary",
+            "z": 1,
+            "rect": {
+              "right": 9,
+              "top": -1,
+              "width": 4,
+              "height": 4
+            }
+          }
+        ]
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "tint"
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "font": "serif"
+        }
+      },
+      "separator.section:marker": {
+        "fill": "petal",
+        "height": 10
+      },
+      "separator.divider": {
+        "variant": "dotted",
+        "fill": "petal"
+      },
+      "value.progress": {
+        "height": 6
+      },
+      "value.progress:fill": {
+        "fill": "primary"
+      },
+      "value.progress:head": {
+        "fill": "petal",
+        "height": 12
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "petal",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1.5
+            },
+            "z": 1
+          }
+        ]
+      }
+    }
+  }
+}

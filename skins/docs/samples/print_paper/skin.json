@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "print_paper",
+  "version": 2,
+  "name": {
+    "en": "Print Paper",
+    "vi": "Giấy in"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#000000",
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "onSurface": "#000000",
+    "onSurfaceVariant": "#333333",
+    "outline": "#000000"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ffffff",
+        "background": "#000000",
+        "surface": "#000000",
+        "onSurface": "#ffffff",
+        "onSurfaceVariant": "#cccccc",
+        "outline": "#ffffff"
+      }
+    }
+  ],
+  "app": {
+    "base": "Eink",
+    "type": {
+      "title": {
+        "font": "serif",
+        "weight": 800
+      },
+      "heading": {
+        "font": "serif",
+        "weight": 700
+      }
+    },
+    "page": {
+      "variant": "plain"
+    },
+    "components": {
+      "surface.card": {
+        "radius": 0,
+        "border": {
+          "width": 2,
+          "color": "onSurface"
+        }
+      },
+      "control": {
+        "radius": 0
+      },
+      "separator.section": {
+        "variant": "line"
+      },
+      "separator.section:trail": {
+        "fill": "onSurface",
+        "height": 2
+      },
+      "separator.divider": {
+        "variant": "solid",
+        "fill": "onSurface",
+        "height": 1
+      },
+      "indicator.tab": {
+        "@selected": {
+          "variant": "underline",
+          "height": 3
+        }
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/masthead_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 10
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/masthead_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 10
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}

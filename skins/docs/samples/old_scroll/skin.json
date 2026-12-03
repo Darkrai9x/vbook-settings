@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "old_scroll",
+  "version": 5,
+  "name": {
+    "en": "Old Scroll",
+    "vi": "Cổ thư"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#a8321f",
+    "background": "#f4e9cf",
+    "surface": "#fbf4e2",
+    "onSurface": "#3a2715",
+    "onSurfaceVariant": "#7a6248",
+    "ornament": "#9c7a44",
+    "paper": "#f6edd6"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#e0674f",
+        "background": "#261c13",
+        "surface": "#30261b",
+        "onSurface": "#ebdcc0",
+        "onSurfaceVariant": "#b09a7c",
+        "ornament": "#c9a76a",
+        "paper": "#3a2e22"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "type": {
+      "title": {
+        "font": "Literata",
+        "weight": 700
+      },
+      "heading": {
+        "font": "Literata"
+      },
+      "body": {
+        "font": "Literata"
+      }
+    },
+    "page": {
+      "fill": "linear-gradient(180deg, background, paper)",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/parchment_light.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/parchment_dark.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 0,
+        "fill": "surface",
+        "border": {
+          "width": 1.2,
+          "color": "ornament",
+          "style": "double"
+        },
+        "layers": [
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "ornament",
+            "z": 1,
+            "rect": {
+              "left": -3,
+              "top": -3,
+              "width": 7,
+              "height": 7
+            }
+          },
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "ornament",
+            "z": 1,
+            "rect": {
+              "right": -3,
+              "top": -3,
+              "width": 7,
+              "height": 7
+            }
+          },
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "ornament",
+            "z": 1,
+            "rect": {
+              "left": -3,
+              "bottom": -3,
+              "width": 7,
+              "height": 7
+            }
+          },
+          {
+            "type": "shape",
+            "shape": "circle",
+            "fill": "ornament",
+            "z": 1,
+            "rect": {
+              "right": -3,
+              "bottom": -3,
+              "width": 7,
+              "height": 7
+            }
+          }
+        ]
+      },
+      "bar.top:title": {
+        "fill": "paper",
+        "border": {
+          "width": 1,
+          "color": "ornament",
+          "style": "double"
+        },
+        "padding": [
+          18,
+          4
+        ]
+      },
+      "separator.section": {
+        "variant": "line"
+      },
+      "separator.section:trail": {
+        "fill": "ornament",
+        "height": 1
+      },
+      "separator.divider": {
+        "variant": "dashed",
+        "fill": "ornament@50%"
+      },
+      "indicator.tab": {
+        "@selected": {
+          "variant": "underline",
+          "fill": "primary",
+          "height": 2
+        }
+      },
+      "indicator.nav": {
+        "@selected": {
+          "fill": "primary",
+          "radius": 3,
+          "content": "#ffffff"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "ornament"
+        }
+      },
+      "control.button.primary": {
+        "radius": 0,
+        "fill": "primary",
+        "border": {
+          "width": 1,
+          "color": "paper",
+          "style": "double"
+        }
+      },
+      "control.chip": {
+        "radius": 0,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "ornament"
+        },
+        "@selected": {
+          "fill": "primary@15%",
+          "border": {
+            "color": "primary"
+          },
+          "content": "primary"
+        }
+      },
+      "toggle.switch": {
+        "variant": "square"
+      },
+      "toggle.switch:track": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "ornament"
+        },
+        "@checked": {
+          "fill": "primary@15%",
+          "border": {
+            "color": "primary"
+          }
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "paper",
+        "border": {
+          "width": 1,
+          "color": "ornament"
+        },
+        "@checked": {
+          "fill": "primary"
+        }
+      },
+      "value.progress:fill": {
+        "fill": "primary"
+      },
+      "value.progress:head": {
+        "fill": "primary",
+        "height": 8
+      },
+      "control.row": {
+        "icon": {
+          "color": "ornament",
+          "well": {
+            "fill": "ornament@15%",
+            "radius": 0
+          }
+        }
+      },
+      "media.avatar": {
+        "border": {
+          "width": 1.5,
+          "color": "ornament"
+        }
+      },
+      "media.cover": {
+        "radius": 0,
+        "border": {
+          "width": 1.2,
+          "color": "ornament",
+          "style": "double"
+        }
+      },
+      "media.cover:tag": {
+        "fill": "#3b2a1a@90%"
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/rule_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 12
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/rule_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 12
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      }
+    },
+    "fonts": {
+      "Literata": {
+        "400": "fonts/Literata.otf"
+      }
+    },
+    "global": {
+      "transition": "fade",
+      "motion": "gentle",
+      "ripple": "ornament@30%"
+    }
+  }
+}

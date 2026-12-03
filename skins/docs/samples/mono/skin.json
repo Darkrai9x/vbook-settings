@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "mono",
+  "version": 2,
+  "name": {
+    "en": "Mono",
+    "vi": "Đơn sắc"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#111111",
+    "onPrimary": "#ffffff",
+    "background": "#fafafa",
+    "surface": "#ffffff",
+    "onSurface": "#111111",
+    "onSurfaceVariant": "#737373",
+    "outline": "#e5e5e5",
+    "line": "#e5e5e5",
+    "secondaryContainer": "#111111",
+    "onSecondaryContainer": "#ffffff"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ededed",
+        "onPrimary": "#0a0a0a",
+        "background": "#0a0a0a",
+        "surface": "#141414",
+        "onSurface": "#ededed",
+        "onSurfaceVariant": "#8a8a8a",
+        "outline": "#262626",
+        "line": "#262626",
+        "secondaryContainer": "#ededed",
+        "onSecondaryContainer": "#0a0a0a"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "bases": [
+      "Material3"
+    ],
+    "type": {
+      "title": {
+        "weight": 600,
+        "letterSpacing": -0.5
+      }
+    },
+    "components": {
+      "surface.card": {
+        "radius": 12,
+        "border": {
+          "width": 1,
+          "color": "line"
+        },
+        "variant": "grouped"
+      },
+      "control": {
+        "radius": "full"
+      },
+      "control.button.primary": {
+        "fill": "primary",
+        "content": "onPrimary"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary"
+        }
+      },
+      "separator.divider": {
+        "variant": "solid",
+        "fill": "line"
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "line"
+        }
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "onSurface",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 3
+            },
+            "z": 1
+          }
+        ]
+      }
+    },
+    "page": {
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/grain_light.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/grain_dark.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    }
+  }
+}

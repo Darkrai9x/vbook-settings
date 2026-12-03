@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "frost",
+  "version": 2,
+  "name": {
+    "en": "Frost",
+    "vi": "Sương"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#2563eb",
+    "background": "#f0f4f9",
+    "surface": "#ffffff",
+    "onSurface": "#0f172a",
+    "onSurfaceVariant": "#64748b",
+    "line": "#dce4ee",
+    "pattern": "#dce4ee",
+    "secondaryContainer": "#dbe6fd"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#60a5fa",
+        "background": "#0b1220",
+        "surface": "#131c30",
+        "onSurface": "#e2e8f0",
+        "onSurfaceVariant": "#8b9ab3",
+        "line": "#1f2a40",
+        "pattern": "#1f2a40",
+        "secondaryContainer": "#1b2c4d"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "Flat"
+    ],
+    "type": {
+      "title": {
+        "weight": 700,
+        "letterSpacing": -0.3
+      }
+    },
+    "page": {
+      "variant": "dots",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/corner_light.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "width": 250,
+            "height": 250
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/corner_dark.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "top": 0,
+            "width": 250,
+            "height": 250
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/corner2_light.png",
+          "fit": "crop",
+          "rect": {
+            "right": 0,
+            "bottom": 0,
+            "width": 250,
+            "height": 250
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/corner2_dark.png",
+          "fit": "crop",
+          "rect": {
+            "right": 0,
+            "bottom": 0,
+            "width": 250,
+            "height": 250
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 16,
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "line"
+        }
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "tint"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "radius": "full",
+        "border": {
+          "width": 1,
+          "color": "line"
+        }
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "line",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1
+            },
+            "z": 1
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "ink_wash",
+  "version": 2,
+  "name": {
+    "en": "Ink Wash",
+    "vi": "Mực tàu"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#000000",
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "onSurface": "#000000",
+    "onSurfaceVariant": "#3a3a3a",
+    "pattern": "#000000",
+    "outline": "#000000"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ffffff",
+        "background": "#000000",
+        "surface": "#000000",
+        "onSurface": "#ffffff",
+        "onSurfaceVariant": "#c8c8c8",
+        "pattern": "#ffffff",
+        "outline": "#ffffff"
+      }
+    }
+  ],
+  "app": {
+    "base": "Eink",
+    "type": {
+      "title": {
+        "font": "serif",
+        "weight": 700,
+        "letterSpacing": 2
+      }
+    },
+    "page": {
+      "variant": "dots",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/ridges_light.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 260
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/ridges_dark.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 260
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 0,
+        "border": {
+          "width": 1.5,
+          "color": "onSurface",
+          "style": "double"
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "font": "serif"
+        }
+      },
+      "separator.section:marker": {
+        "shape": "cut",
+        "radius": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "height": 10
+      },
+      "separator.divider": {
+        "variant": "dotted",
+        "fill": "onSurface"
+      },
+      "control": {
+        "radius": 2
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/brush_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/brush_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}

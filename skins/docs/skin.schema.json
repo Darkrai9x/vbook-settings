@@ -1,0 +1,838 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vbook.app/schema/skin.json",
+  "title": "vBook skin (skin.json)",
+  "description": "A vBook skin (skin.json): shared colours, an `app` group (the whole app, see skin.md §4) and/or a `reader` group (the reading page, see skin.md §5). The app reads leniently: what it can't read in the `app` group is skipped and listed as an import warning; unknown keys inside a layer are ignored silently, so validate against this schema to catch typos.",
+  "type": "object",
+  "required": [
+    "id"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "minApp": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "3 for any skin with an `app` group."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
+      "$ref": "#/$defs/localized"
+    },
+    "author": {
+      "type": "string"
+    },
+    "preview": {
+      "$ref": "#/$defs/path"
+    },
+    "appPreview": {
+      "$ref": "#/$defs/path"
+    },
+    "tokens": {
+      "$ref": "#/$defs/tokens"
+    },
+    "palettes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "when": {
+            "$ref": "#/$defs/when"
+          },
+          "tokens": {
+            "$ref": "#/$defs/tokens"
+          }
+        },
+        "required": [
+          "tokens"
+        ]
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "string",
+            "pattern": "^\\d{1,2}:\\d{2}$"
+          },
+          "tokens": {
+            "$ref": "#/$defs/tokens"
+          }
+        },
+        "required": [
+          "at"
+        ]
+      }
+    },
+    "imageSets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "pattern": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 128
+          }
+        },
+        "required": [
+          "pattern",
+          "count"
+        ]
+      }
+    },
+    "app": {
+      "$ref": "#/$defs/app"
+    },
+    "reader": {
+      "type": "object",
+      "description": "The reading page group: fields as in skin.md §5 (body, layers, spine…)."
+    },
+    "spine": {
+      "$ref": "#/$defs/spine"
+    }
+  },
+  "$defs": {
+    "spine": {
+      "type": "object",
+      "description": "The fold of a two-page spread (skin.md §5.2).",
+      "properties": {
+        "style": { "enum": ["shade", "line", "stitch", "none"] },
+        "color": { "$ref": "#/$defs/color" },
+        "strength": { "type": "number", "minimum": 0, "maximum": 2 },
+        "width": { "type": "number", "minimum": 4, "maximum": 160 },
+        "lineWidth": { "type": "number", "minimum": 0.5, "maximum": 8 }
+      },
+      "additionalProperties": false
+    },
+    "localized": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "path": {
+      "type": "string",
+      "not": {
+        "pattern": "(^/|\\.\\.|:)"
+      }
+    },
+    "color": {
+      "type": "string",
+      "description": "#rrggbb or #rrggbbaa (alpha last), a token name, either with @NN% (that opacity). `fill` (and page `fill`) also takes a CSS linear-/radial-gradient of skin colours; `transparent` works only inside a gradient.",
+      "anyOf": [
+        {
+          "pattern": "^#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})(@\\d{1,3}%)?$"
+        },
+        {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*(@\\d{1,3}%)?$"
+        },
+        {
+          "pattern": "^(linear|radial)-gradient\\(.*\\)$"
+        },
+        {
+          "const": "transparent"
+        }
+      ]
+    },
+    "tokens": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/color"
+      }
+    },
+    "when": {
+      "type": "object",
+      "properties": {
+        "dark": {
+          "type": "boolean"
+        },
+        "eink": {
+          "type": "boolean"
+        },
+        "time": {
+          "type": "string",
+          "pattern": "^\\d{1,2}:\\d{2}-\\d{1,2}:\\d{2}$"
+        },
+        "if": {
+          "type": "string",
+          "description": "An expression that must be true, e.g. \"{phase == 'night'}\"."
+        },
+        "pages": {
+          "enum": [
+            "first",
+            "other"
+          ],
+          "description": "Reading page only (`first` never holds in the app group)."
+        }
+      }
+    },
+    "base": {
+      "enum": [
+        "Material3",
+        "LiquidGlass",
+        "Flat",
+        "Eink"
+      ]
+    },
+    "length": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 4096
+    },
+    "edges": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/length"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/length"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/length"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      ]
+    },
+    "text": {
+      "type": "object",
+      "properties": {
+        "font": {
+          "type": "string",
+          "description": "serif, sans, mono, cursive, a family named in app.fonts, or a font file in the package (fonts/x.ttf)."
+        },
+        "weight": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 900
+        },
+        "size": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2.5
+        },
+        "letterSpacing": {
+          "type": "number",
+          "minimum": -5,
+          "maximum": 20
+        },
+        "case": {
+          "enum": [
+            "normal",
+            "upper"
+          ]
+        },
+        "color": {
+          "$ref": "#/$defs/color"
+        }
+      },
+      "additionalProperties": false
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "fill": {
+          "$ref": "#/$defs/color"
+        },
+        "border": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/length"
+            },
+            {
+              "const": "none"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "width": {
+                  "$ref": "#/$defs/length"
+                },
+                "color": {
+                  "$ref": "#/$defs/color"
+                },
+                "style": {
+                  "enum": [
+                    "solid",
+                    "dashed",
+                    "dotted",
+                    "double"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "radius": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/length"
+            },
+            {
+              "const": "full"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/length"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          ]
+        },
+        "shape": {
+          "enum": [
+            "rounded",
+            "cut",
+            "notch",
+            "diamond"
+          ]
+        },
+        "shadow": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "0..3: soft depth; with shape cut/notch/diamond a hard offset copy (shadow x 3 dp). Ignored under a see-through fill."
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "padding": {
+          "$ref": "#/$defs/edges"
+        },
+        "margin": {
+          "$ref": "#/$defs/edges"
+        },
+        "height": {
+          "$ref": "#/$defs/length"
+        },
+        "minWidth": {
+          "$ref": "#/$defs/length"
+        },
+        "content": {
+          "$ref": "#/$defs/color"
+        },
+        "icon": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "well": {
+              "$ref": "#/$defs/style"
+            }
+          },
+          "additionalProperties": false
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/layer"
+          },
+          "description": "Drawn in the component's box (skin.md §4.8). Past 64 drawn per style (256 for `page`) the rest are skipped."
+        },
+        "container": {
+          "enum": [
+            "keep",
+            "replace"
+          ]
+        },
+        "variant": {
+          "type": "string",
+          "description": "A ready-made look; allowed values per path in skin.md §4.6 (others are skipped with a warning)."
+        }
+      },
+      "patternProperties": {
+        "^@(focused|error|selected|checked|pressed|disabled)$": {
+          "$ref": "#/$defs/stateStyle"
+        }
+      },
+      "additionalProperties": false
+    },
+    "app": {
+      "type": "object",
+      "properties": {
+        "tokens": {
+          "$ref": "#/$defs/tokens"
+        },
+        "base": {
+          "$ref": "#/$defs/base"
+        },
+        "bases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/base"
+          }
+        },
+        "type": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "display",
+              "title",
+              "heading",
+              "body",
+              "label",
+              "caption"
+            ]
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "page": {
+          "$ref": "#/$defs/style"
+        },
+        "components": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(surface|bar|control|indicator|toggle|value|media|separator|feedback)(\\.[A-Za-z0-9]+)*(:[A-Za-z0-9]+)?$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/style"
+          }
+        },
+        "global": {
+          "type": "object",
+          "properties": {
+            "motion": {
+              "enum": [
+                "base",
+                "gentle",
+                "reduced",
+                "none"
+              ]
+            },
+            "iconStyle": {
+              "enum": [
+                "base",
+                "material",
+                "cupertino"
+              ]
+            },
+            "transition": {
+              "enum": [
+                "base",
+                "fade",
+                "slide",
+                "scale",
+                "none"
+              ]
+            },
+            "press": {
+              "enum": [
+                "base",
+                "scale",
+                "sink",
+                "none"
+              ]
+            },
+            "haptic": {
+              "enum": [
+                "base",
+                "light",
+                "none"
+              ]
+            },
+            "ripple": {
+              "$ref": "#/$defs/color"
+            }
+          },
+          "additionalProperties": false
+        },
+        "fonts": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "\\.(ttf|otf|TTF|OTF)$"
+              },
+              {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[1-9]00$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "\\.(ttf|otf|TTF|OTF)$"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "stateStyle": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/style"
+        }
+      ],
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "@focused"
+            ]
+          },
+          {
+            "required": [
+              "@error"
+            ]
+          },
+          {
+            "required": [
+              "@selected"
+            ]
+          },
+          {
+            "required": [
+              "@checked"
+            ]
+          },
+          {
+            "required": [
+              "@pressed"
+            ]
+          },
+          {
+            "required": [
+              "@disabled"
+            ]
+          }
+        ]
+      }
+    },
+    "expr": {
+      "type": "string",
+      "pattern": "^\\s*\\{[^{}]*\\}\\s*$",
+      "description": "One `{…}` expression worked out when drawn (see skin.md §4.12)."
+    },
+    "num": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "$ref": "#/$defs/expr"
+        }
+      ]
+    },
+    "rect": {
+      "type": "object",
+      "description": "A box inside the parent's, in dp, CSS-like: a side pins that edge, width/height size it; neither on an axis fills it (a lone size is centred). Negative sides reach outside.",
+      "properties": {
+        "left": {
+          "$ref": "#/$defs/num"
+        },
+        "top": {
+          "$ref": "#/$defs/num"
+        },
+        "right": {
+          "$ref": "#/$defs/num"
+        },
+        "bottom": {
+          "$ref": "#/$defs/num"
+        },
+        "width": {
+          "$ref": "#/$defs/num"
+        },
+        "height": {
+          "$ref": "#/$defs/num"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layer": {
+      "type": "object",
+      "description": "A picture, frame, shape, text or group drawn in a box (skin.md §4.8).",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "image",
+            "frame",
+            "set",
+            "text",
+            "shape",
+            "texture",
+            "group"
+          ]
+        },
+        "anchor": {
+          "enum": [
+            "page",
+            "body",
+            "top",
+            "bottom",
+            "spine"
+          ],
+          "description": "Reading page only; ignored in the app group (a layer fills the box of the style that holds it)."
+        },
+        "rect": {
+          "$ref": "#/$defs/rect"
+        },
+        "z": {
+          "type": "integer",
+          "description": "< 0 under the component's content, >= 0 over it."
+        },
+        "opacity": {
+          "$ref": "#/$defs/num"
+        },
+        "when": {
+          "$ref": "#/$defs/when"
+        },
+        "bind": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "src": {
+          "type": "string",
+          "description": "A path inside the package (image, frame); may hold {…} parts."
+        },
+        "fit": {
+          "enum": [
+            "crop",
+            "contain",
+            "fill"
+          ]
+        },
+        "slice": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "frame: left, top, right, bottom insets in the picture's pixels."
+        },
+        "srcDensity": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "frame: picture pixels per dp (default 2)."
+        },
+        "set": {
+          "type": "string"
+        },
+        "pick": {
+          "type": [
+            "string",
+            "number"
+          ]
+        },
+        "count": {
+          "$ref": "#/$defs/num"
+        },
+        "gap": {
+          "$ref": "#/$defs/num"
+        },
+        "highlight": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/expr"
+            }
+          ]
+        },
+        "dim": {
+          "$ref": "#/$defs/num"
+        },
+        "radius": {
+          "$ref": "#/$defs/num"
+        },
+        "value": {
+          "type": "string"
+        },
+        "size": {
+          "$ref": "#/$defs/num"
+        },
+        "color": {
+          "type": "string"
+        },
+        "align": {
+          "enum": [
+            "start",
+            "center",
+            "end"
+          ]
+        },
+        "weight": {
+          "$ref": "#/$defs/num"
+        },
+        "italic": {
+          "type": "boolean"
+        },
+        "font": {
+          "enum": [
+            "serif",
+            "sans",
+            "mono"
+          ]
+        },
+        "letterSpacing": {
+          "$ref": "#/$defs/num"
+        },
+        "maxLines": {
+          "$ref": "#/$defs/num"
+        },
+        "shape": {
+          "enum": [
+            "rect",
+            "line",
+            "circle"
+          ]
+        },
+        "fill": {
+          "type": "string"
+        },
+        "fillEnd": {
+          "type": "string"
+        },
+        "gradient": {
+          "type": "string"
+        },
+        "stroke": {
+          "type": "string"
+        },
+        "strokeWidth": {
+          "$ref": "#/$defs/num"
+        },
+        "progress": {
+          "type": "string"
+        },
+        "texture": {
+          "enum": [
+            "paper",
+            "do",
+            "linen",
+            "aged"
+          ],
+          "description": "Reading page only: not drawn in the app group."
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/layer"
+          },
+          "maxItems": 64
+        },
+        "repeat": {
+          "$ref": "#/$defs/num"
+        },
+        "rotate": {
+          "$ref": "#/$defs/num"
+        },
+        "scale": {
+          "$ref": "#/$defs/num"
+        },
+        "translateX": {
+          "$ref": "#/$defs/num"
+        },
+        "translateY": {
+          "$ref": "#/$defs/num"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "image"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "src"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "frame"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "src",
+              "slice"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "set"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "set"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "text"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "value"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "aurora",
+  "version": 2,
+  "name": {
+    "en": "Aurora",
+    "vi": "Cực quang"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#6e56cf",
+    "background": "#f7f5ff",
+    "surface": "#ffffff",
+    "onSurface": "#1c1830",
+    "onSurfaceVariant": "#6b6680",
+    "blob1": "#c9b8ff8c",
+    "blob2": "#ffc7b08c",
+    "blob3": "#a8d8ff8c",
+    "secondaryContainer": "#e9e3ff"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#b4a3ff",
+        "background": "#0e0b1a",
+        "surface": "#1e1934",
+        "onSurface": "#f1eeff",
+        "onSurfaceVariant": "#9d97b8",
+        "blob1": "#5b3fd18c",
+        "blob2": "#b0476a8c",
+        "blob3": "#2a6fb08c",
+        "secondaryContainer": "#2c2450"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "LiquidGlass",
+      "Flat"
+    ],
+    "type": {
+      "title": {
+        "weight": 700,
+        "letterSpacing": -0.5
+      }
+    },
+    "page": {
+      "variant": "mesh",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/lights_light.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "height": 560
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/lights_dark.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "height": 560
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 24,
+        "fill": "surface",
+        "opacity": 0.72,
+        "shadow": 1
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "tint"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "opacity": 0.8,
+        "radius": "full",
+        "shadow": 1
+      }
+    }
+  }
+}

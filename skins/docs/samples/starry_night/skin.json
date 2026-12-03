@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "starry_night",
+  "version": 2,
+  "name": {
+    "en": "Starry Night",
+    "vi": "Đêm sao"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#3d4ba8",
+    "background": "#dce3ff",
+    "surface": "#ffffff",
+    "onSurface": "#1c2040",
+    "onSurfaceVariant": "#5b6185",
+    "gold": "#c79a2e",
+    "sky1": "#dce3ff",
+    "sky2": "#fce6d6"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#f2c14e",
+        "onPrimary": "#151a3a",
+        "background": "#070b20",
+        "surface": "#1a2350",
+        "onSurface": "#e9ecff",
+        "onSurfaceVariant": "#9aa2cc",
+        "gold": "#f2c14e",
+        "sky1": "#070b20",
+        "sky2": "#1c2556"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "LiquidGlass",
+      "Flat"
+    ],
+    "type": {
+      "title": {
+        "weight": 300,
+        "letterSpacing": 1.2
+      }
+    },
+    "page": {
+      "fill": "linear-gradient(180deg, sky1, sky2)",
+      "layers": [
+        {
+          "type": "group",
+          "repeat": 24,
+          "z": -1,
+          "layers": [
+            {
+              "type": "shape",
+              "shape": "circle",
+              "fill": "gold@60%",
+              "rect": {
+                "left": "{(i * 97) % 360}",
+                "top": "{(i * 53) % 520}",
+                "width": 3,
+                "height": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "shape",
+          "shape": "circle",
+          "gradient": "radial-gradient(circle, gold@45%, transparent 70%)",
+          "z": -1,
+          "rect": {
+            "right": -40,
+            "top": -40,
+            "width": 220,
+            "height": 220
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/moon_light.png",
+          "fit": "crop",
+          "rect": {
+            "right": 12,
+            "bottom": 110,
+            "width": 84,
+            "height": 84
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/moon_dark.png",
+          "fit": "crop",
+          "rect": {
+            "right": 12,
+            "bottom": 110,
+            "width": 84,
+            "height": 84
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface.card": {
+        "radius": 20,
+        "fill": "surface",
+        "opacity": 0.85,
+        "border": {
+          "width": 1,
+          "color": "gold@60%"
+        },
+        "layers": [
+          {
+            "type": "shape",
+            "shape": "circle",
+            "gradient": "radial-gradient(circle, gold, transparent 65%)",
+            "z": 1,
+            "rect": {
+              "right": -2,
+              "top": -2,
+              "width": 16,
+              "height": 16
+            }
+          }
+        ]
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "tint",
+          "content": "gold"
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "case": "upper",
+          "letterSpacing": 2
+        }
+      },
+      "separator.section:marker": {
+        "fill": "gold",
+        "height": 6
+      },
+      "value.progress:fill": {
+        "fill": "linear-gradient(90deg, gold@30%, gold)"
+      },
+      "value.progress:head": {
+        "fill": "gold",
+        "height": 10,
+        "shadow": 2
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "opacity": 0.85,
+        "radius": "full",
+        "border": {
+          "width": 1,
+          "color": "gold@40%"
+        }
+      },
+      "bar.top": {
+        "fill": "linear-gradient(180deg, sky2, sky1)",
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "gold",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1.5
+            },
+            "z": 1
+          }
+        ]
+      }
+    }
+  }
+}

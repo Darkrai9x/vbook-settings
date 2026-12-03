@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "pixel",
+  "version": 8,
+  "name": {
+    "en": "Pixel",
+    "vi": "Pixel"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#c8382f",
+    "onPrimary": "#ffffff",
+    "background": "#f3ecd8",
+    "surface": "#fffdf5",
+    "onSurface": "#1b1b1b",
+    "onSurfaceVariant": "#5a5a5a",
+    "ink": "#1b1b1b",
+    "pattern": "#1b1b1b14",
+    "gold": "#ffd23f"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ffd23f",
+        "onPrimary": "#000000",
+        "background": "#15152a",
+        "surface": "#25253f",
+        "onSurface": "#f2f2f2",
+        "onSurfaceVariant": "#a6a6c2",
+        "ink": "#f2f2f2",
+        "pattern": "#f2f2f214",
+        "gold": "#c8382f"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "type": {
+      "title": {
+        "font": "mono",
+        "weight": 800
+      },
+      "heading": {
+        "font": "mono"
+      },
+      "label": {
+        "font": "mono"
+      }
+    },
+    "page": {
+      "variant": "dots",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/land_light.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 200
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/land_dark.png",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 200
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface": {
+        "shape": "notch",
+        "radius": 3
+      },
+      "surface.card": {
+        "fill": "surface",
+        "border": {
+          "width": 2.5,
+          "color": "ink"
+        },
+        "shadow": 1
+      },
+      "control": {
+        "shape": "notch",
+        "radius": 3,
+        "border": {
+          "width": 2,
+          "color": "ink"
+        }
+      },
+      "control.button.primary": {
+        "fill": "primary",
+        "content": "onPrimary",
+        "text": {
+          "case": "upper"
+        },
+        "shadow": 1
+      },
+      "control.chip": {
+        "fill": "surface",
+        "text": {
+          "case": "upper"
+        },
+        "@selected": {
+          "fill": "primary",
+          "content": "onPrimary"
+        },
+        "shadow": 1
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary",
+          "shape": "notch"
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "case": "upper",
+          "font": "mono"
+        }
+      },
+      "separator.section:marker": {
+        "fill": "primary",
+        "shape": "notch",
+        "height": 8
+      },
+      "separator.divider": {
+        "variant": "dashed",
+        "fill": "ink@40%"
+      },
+      "value.progress": {
+        "variant": "segmented"
+      },
+      "value.progress:segment": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "ink"
+        },
+        "@checked": {
+          "fill": "primary"
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 2.5,
+          "color": "ink"
+        }
+      },
+      "toggle.switch": {
+        "variant": "square"
+      },
+      "toggle.switch:track": {
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "fill": "surface",
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 3,
+        "height": 28,
+        "minWidth": 58,
+        "layers": [
+          {
+            "type": "text",
+            "value": "OFF",
+            "rect": {
+              "top": 0,
+              "bottom": 0,
+              "width": 28,
+              "right": 4
+            },
+            "size": 11,
+            "weight": 900,
+            "color": "onSurfaceVariant",
+            "align": "center",
+            "font": "mono",
+            "z": 0
+          }
+        ],
+        "@checked": {
+          "fill": "primary",
+          "layers": [
+            {
+              "type": "text",
+              "value": "ON",
+              "rect": {
+                "top": 0,
+                "bottom": 0,
+                "width": 28,
+                "left": 4
+              },
+              "size": 11,
+              "weight": 900,
+              "color": "onPrimary",
+              "align": "center",
+              "font": "mono",
+              "z": 0
+            }
+          ]
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "ink",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shape": "notch",
+        "radius": 2,
+        "height": 20,
+        "@checked": {
+          "fill": "surface"
+        }
+      },
+      "media.cover": {
+        "shape": "notch",
+        "radius": 3,
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1
+      },
+      "media.cover:tag": {
+        "fill": "primary"
+      },
+      "bar.top": {
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/bricks_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 6
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/bricks_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 6
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ],
+        "fill": "surface",
+        "height": 64
+      },
+      "bar.top:title": {
+        "fill": "primary",
+        "content": "onPrimary",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 3,
+        "padding": [
+          12,
+          4
+        ],
+        "text": {
+          "weight": 900,
+          "case": "upper",
+          "color": "onPrimary"
+        }
+      },
+      "control.iconButton": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 3,
+        "height": 38,
+        "content": "ink"
+      },
+      "control.row": {
+        "icon": {
+          "color": "onPrimary",
+          "well": {
+            "fill": "primary",
+            "shape": "notch",
+            "radius": 3,
+            "height": 34
+          }
+        }
+      },
+      "toggle.checkbox": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 2,
+        "height": 22,
+        "@checked": {
+          "fill": "primary"
+        }
+      },
+      "toggle.checkbox:mark": {
+        "fill": "onPrimary"
+      },
+      "toggle.radio": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "diamond",
+        "height": 24
+      },
+      "toggle.radio:mark": {
+        "fill": "primary",
+        "shape": "diamond",
+        "height": 10
+      },
+      "value.slider:track": {
+        "fill": "ink@20%",
+        "height": 8
+      },
+      "value.slider:fill": {
+        "fill": "primary"
+      },
+      "value.slider:head": {
+        "fill": "gold",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 2,
+        "height": 24
+      },
+      "control.menuItem": {
+        "@selected": {
+          "fill": "ink",
+          "content": "surface"
+        }
+      },
+      "surface.dialog:title": {
+        "variant": "bar",
+        "fill": "primary",
+        "content": "onPrimary",
+        "text": {
+          "weight": 900,
+          "case": "upper",
+          "color": "onPrimary"
+        }
+      },
+      "feedback.toast": {
+        "fill": "ink",
+        "content": "surface",
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 3
+      },
+      "media.avatar": {
+        "variant": "square",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        }
+      },
+      "control.tile": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shadow": 1,
+        "shape": "notch",
+        "radius": 3,
+        "@selected": {
+          "fill": "primary",
+          "content": "onPrimary"
+        }
+      },
+      "surface.field": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "ink"
+        },
+        "shape": "notch",
+        "radius": 3
+      }
+    },
+    "global": {
+      "transition": "none",
+      "press": "sink",
+      "haptic": "light"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "sand",
+  "version": 4,
+  "name": {
+    "en": "Sand",
+    "vi": "Cát"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#c2552d",
+    "background": "#f5f1ea",
+    "surface": "#fffdf8",
+    "onSurface": "#26211c",
+    "onSurfaceVariant": "#6f655a",
+    "line": "#e8e1d5"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#e58a63",
+        "background": "#1c1917",
+        "surface": "#27231f",
+        "onSurface": "#f2ede6",
+        "onSurfaceVariant": "#a39888",
+        "line": "#35302a"
+      }
+    }
+  ],
+  "app": {
+    "base": "Material3",
+    "bases": [
+      "Flat",
+      "LiquidGlass",
+      "Eink"
+    ],
+    "type": {
+      "title": {
+        "font": "serif",
+        "weight": 600
+      },
+      "heading": {
+        "font": "serif"
+      }
+    },
+    "components": {
+      "surface.card": {
+        "radius": 18,
+        "shadow": 1,
+        "fill": "surface",
+        "variant": "grouped"
+      },
+      "control": {
+        "radius": "full"
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "underline",
+          "fill": "primary"
+        }
+      },
+      "control.row": {
+        "icon": {
+          "color": "primary",
+          "well": {
+            "fill": "primary@12%",
+            "radius": 10
+          }
+        }
+      },
+      "separator.divider": {
+        "variant": "solid",
+        "fill": "line"
+      },
+      "media.cover": {
+        "radius": 10,
+        "shadow": 1
+      },
+      "bar.top": {
+        "fill": "linear-gradient(180deg, surface, background)",
+        "layers": [
+          {
+            "type": "shape",
+            "fill": "line",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 1
+            },
+            "z": 1
+          }
+        ]
+      }
+    },
+    "page": {
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/dunes_light.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 330
+          },
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/dunes_dark.webp",
+          "fit": "crop",
+          "rect": {
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "height": 330
+          },
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    }
+  }
+}

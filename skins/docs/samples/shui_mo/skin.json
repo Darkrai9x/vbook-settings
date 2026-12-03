@@ -1,0 +1,693 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "shui_mo",
+  "version": 3,
+  "name": {
+    "en": "Shui Mo",
+    "vi": "Thuỷ Mặc"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#b8332a",
+    "onPrimary": "#faf6ec",
+    "background": "#f2ede1",
+    "surface": "#f8f4ea",
+    "onSurface": "#1e1c19",
+    "onSurfaceVariant": "#6a645a",
+    "outline": "#1e1c1966",
+    "ink": "#1e1c19",
+    "paper": "#f8f4ea",
+    "mist": "#8a8f90",
+    "secondaryContainer": "#e6dfcf"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#d9573f",
+        "onPrimary": "#15140f",
+        "background": "#18170f",
+        "surface": "#211f1a",
+        "onSurface": "#e8e1d1",
+        "onSurfaceVariant": "#a39b8c",
+        "outline": "#e2dbcb66",
+        "ink": "#e2dbcb",
+        "paper": "#211f1a",
+        "mist": "#6e706c",
+        "secondaryContainer": "#2e2b24"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "bases": [
+      "Material3"
+    ],
+    "type": {
+      "display": {
+        "font": "serif",
+        "weight": 700
+      },
+      "title": {
+        "font": "serif",
+        "weight": 700,
+        "letterSpacing": 0.5
+      },
+      "heading": {
+        "font": "serif",
+        "weight": 600
+      }
+    },
+    "global": {
+      "transition": "fade",
+      "motion": "gentle"
+    },
+    "page": {
+      "fill": "background",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/paper_light.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/paper_dark.webp",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "bar.top": {
+        "fill": "background",
+        "height": 72,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/header_light.webp",
+            "fit": "crop",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/header_dark.webp",
+            "fit": "crop",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/brush_line_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/brush_line_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "bar.top:title": {
+        "text": {
+          "font": "serif",
+          "weight": 700,
+          "letterSpacing": 1
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/brush_line_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/brush_line_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "height": 8
+            },
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.card": {
+        "fill": "surface",
+        "radius": 3,
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/card_frame_light.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/card_frame_dark.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.dialog": {
+        "fill": "surface",
+        "radius": 3,
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/card_frame_light.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/card_frame_dark.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "surface.dialog:title": {
+        "text": {
+          "font": "serif",
+          "weight": 700
+        }
+      },
+      "surface.field": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "ink@40%"
+        },
+        "radius": 3
+      },
+      "control.button.primary": {
+        "container": "replace",
+        "content": "paper",
+        "radius": 3,
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/button_light.png",
+            "slice": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/button_dark.png",
+            "slice": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          }
+        ],
+        "text": {
+          "weight": 700,
+          "letterSpacing": 1
+        }
+      },
+      "control.iconButton": {
+        "container": "replace",
+        "height": 40,
+        "content": "ink",
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/enso_light.png",
+            "fit": "contain",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/enso_dark.png",
+            "fit": "contain",
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "control.row": {
+        "icon": {
+          "color": "ink",
+          "well": {
+            "container": "replace",
+            "height": 38,
+            "layers": [
+              {
+                "type": "image",
+                "src": "images/enso_light.png",
+                "fit": "contain",
+                "rect": {},
+                "z": -1,
+                "when": {
+                  "dark": false
+                }
+              },
+              {
+                "type": "image",
+                "src": "images/enso_dark.png",
+                "fit": "contain",
+                "rect": {},
+                "z": -1,
+                "when": {
+                  "dark": true
+                }
+              }
+            ]
+          }
+        }
+      },
+      "control.tile": {
+        "fill": "surface",
+        "radius": 3,
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/card_frame_light.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/card_frame_dark.png",
+            "slice": [
+              32,
+              32,
+              32,
+              32
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": 1,
+            "when": {
+              "dark": true
+            }
+          }
+        ],
+        "@selected": {
+          "fill": "secondaryContainer",
+          "layers": [
+            {
+              "type": "frame",
+              "src": "images/card_frame_light.png",
+              "slice": [
+                32,
+                32,
+                32,
+                32
+              ],
+              "srcDensity": 2,
+              "rect": {},
+              "z": 1,
+              "when": {
+                "dark": false
+              }
+            },
+            {
+              "type": "frame",
+              "src": "images/card_frame_dark.png",
+              "slice": [
+                32,
+                32,
+                32,
+                32
+              ],
+              "srcDensity": 2,
+              "rect": {},
+              "z": 1,
+              "when": {
+                "dark": true
+              }
+            },
+            {
+              "type": "image",
+              "src": "images/seal_light.png",
+              "fit": "contain",
+              "rect": {
+                "right": 6,
+                "top": 6,
+                "width": 14,
+                "height": 14
+              },
+              "z": 1,
+              "when": {
+                "dark": false
+              }
+            },
+            {
+              "type": "image",
+              "src": "images/seal_dark.png",
+              "fit": "contain",
+              "rect": {
+                "right": 6,
+                "top": 6,
+                "width": 14,
+                "height": 14
+              },
+              "z": 1,
+              "when": {
+                "dark": true
+              }
+            }
+          ]
+        }
+      },
+      "control.chip": {
+        "fill": "surface",
+        "border": {
+          "width": 1,
+          "color": "ink@50%"
+        },
+        "radius": 3,
+        "@selected": {
+          "fill": "ink",
+          "content": "paper"
+        }
+      },
+      "control.menuItem": {
+        "@selected": {
+          "fill": "ink@8%"
+        }
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary",
+          "radius": 3
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "font": "serif",
+          "weight": 700
+        }
+      },
+      "separator.section:marker": {
+        "container": "replace",
+        "height": 14,
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/seal_light.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/seal_dark.png",
+            "fit": "contain",
+            "rect": {},
+            "z": 0,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "separator.divider": {
+        "variant": "fade",
+        "fill": "ink@30%"
+      },
+      "toggle.switch:track": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "ink"
+        },
+        "@checked": {
+          "fill": "primary",
+          "border": {
+            "width": 1.5,
+            "color": "primary"
+          }
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "ink",
+        "@checked": {
+          "fill": "paper"
+        }
+      },
+      "toggle.checkbox": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "ink"
+        },
+        "radius": 3,
+        "height": 22,
+        "@checked": {
+          "fill": "primary",
+          "border": {
+            "width": 1.5,
+            "color": "primary"
+          }
+        }
+      },
+      "toggle.checkbox:mark": {
+        "fill": "onPrimary"
+      },
+      "toggle.radio": {
+        "fill": "surface",
+        "border": {
+          "width": 1.5,
+          "color": "ink"
+        },
+        "height": 22
+      },
+      "toggle.radio:mark": {
+        "fill": "primary",
+        "height": 10
+      },
+      "value.progress:track": {
+        "fill": "ink@12%"
+      },
+      "value.progress:fill": {
+        "fill": "primary"
+      },
+      "value.slider:track": {
+        "fill": "ink@15%",
+        "height": 4
+      },
+      "value.slider:fill": {
+        "fill": "primary"
+      },
+      "media.cover": {
+        "border": {
+          "width": 1,
+          "color": "ink@60%"
+        },
+        "radius": 3,
+        "shadow": 1
+      },
+      "media.cover:tag": {
+        "fill": "primary"
+      },
+      "media.avatar": {
+        "border": {
+          "width": 1.5,
+          "color": "ink"
+        }
+      },
+      "feedback.tag": {
+        "fill": "primary@12%",
+        "content": "primary",
+        "radius": 3
+      },
+      "feedback.toast": {
+        "fill": "ink",
+        "content": "paper",
+        "radius": 3
+      },
+      "control.button.filled": {
+        "container": "replace",
+        "content": "paper",
+        "radius": 3,
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/button_light.png",
+            "slice": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/button_dark.png",
+            "slice": [
+              30,
+              30,
+              30,
+              30
+            ],
+            "srcDensity": 2,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          }
+        ],
+        "text": {
+          "weight": 700,
+          "letterSpacing": 1
+        }
+      },
+      "value.circular": {
+        "height": 8
+      },
+      "value.circular:track": {
+        "fill": "ink@10%"
+      }
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schema": 1,
+  "minApp": 3,
+  "id": "phantom",
+  "version": 2,
+  "name": {
+    "en": "Phantom",
+    "vi": "Phantom"
+  },
+  "author": "vBook",
+  "preview": "preview.png",
+  "tokens": {
+    "primary": "#0d0d0d",
+    "onPrimary": "#ffffff",
+    "background": "#ff1f30",
+    "surface": "#ffffff",
+    "onSurface": "#0d0d0d",
+    "onSurfaceVariant": "#141414",
+    "red": "#ff1f30",
+    "secondaryContainer": "#0d0d0d",
+    "onSecondaryContainer": "#ffffff"
+  },
+  "palettes": [
+    {
+      "when": {
+        "dark": true
+      },
+      "tokens": {
+        "primary": "#ff1f30",
+        "onPrimary": "#000000",
+        "background": "#0d0d0d",
+        "surface": "#1a1a1a",
+        "onSurface": "#ffffff",
+        "onSurfaceVariant": "#d6d6d6",
+        "red": "#ff1f30",
+        "secondaryContainer": "#ff1f30",
+        "onSecondaryContainer": "#000000"
+      }
+    }
+  ],
+  "app": {
+    "base": "Flat",
+    "type": {
+      "display": {
+        "weight": 900
+      },
+      "title": {
+        "weight": 900,
+        "letterSpacing": -0.3
+      },
+      "heading": {
+        "weight": 800
+      },
+      "label": {
+        "weight": 700
+      }
+    },
+    "global": {
+      "transition": "slide",
+      "press": "scale",
+      "haptic": "light"
+    },
+    "page": {
+      "fill": "background",
+      "layers": [
+        {
+          "type": "image",
+          "src": "images/page_light.png",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": false
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/page_dark.png",
+          "fit": "crop",
+          "rect": {},
+          "z": -1,
+          "when": {
+            "dark": true
+          }
+        }
+      ]
+    },
+    "components": {
+      "surface": {
+        "shape": "cut",
+        "radius": [
+          0,
+          14,
+          0,
+          14
+        ]
+      },
+      "surface.card": {
+        "fill": "surface",
+        "border": {
+          "width": 3,
+          "color": "onSurface"
+        },
+        "shadow": 1
+      },
+      "surface.dialog:title": {
+        "text": {
+          "case": "upper",
+          "weight": 900
+        }
+      },
+      "control": {
+        "shape": "cut",
+        "radius": [
+          0,
+          9,
+          0,
+          9
+        ],
+        "border": {
+          "width": 2,
+          "color": "onSurface"
+        }
+      },
+      "control.button.primary": {
+        "fill": "primary",
+        "content": "onPrimary",
+        "text": {
+          "case": "upper",
+          "weight": 800
+        },
+        "shadow": 1
+      },
+      "control.chip": {
+        "fill": "surface",
+        "text": {
+          "case": "upper"
+        },
+        "@selected": {
+          "fill": "primary",
+          "content": "onPrimary"
+        }
+      },
+      "indicator": {
+        "@selected": {
+          "variant": "filled",
+          "fill": "primary",
+          "content": "onPrimary",
+          "shape": "cut",
+          "radius": [
+            0,
+            9,
+            0,
+            9
+          ]
+        }
+      },
+      "separator.section": {
+        "variant": "marker",
+        "text": {
+          "case": "upper",
+          "weight": 900
+        }
+      },
+      "separator.section:marker": {
+        "fill": "onSurface",
+        "shape": "cut",
+        "radius": [
+          0,
+          4,
+          0,
+          4
+        ],
+        "height": 12
+      },
+      "separator.divider": {
+        "fill": "onSurface@30%"
+      },
+      "bar.top": {
+        "fill": "surface",
+        "layers": [
+          {
+            "type": "image",
+            "src": "images/edge_light.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 20
+            },
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "image",
+            "src": "images/edge_dark.png",
+            "fit": "fill",
+            "rect": {
+              "left": 0,
+              "right": 0,
+              "bottom": 0,
+              "height": 20
+            },
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
+      "bar.top:title": {
+        "fill": "onSurface",
+        "padding": [
+          14,
+          2
+        ],
+        "shape": "cut",
+        "radius": [
+          0,
+          10,
+          0,
+          10
+        ],
+        "text": {
+          "case": "upper",
+          "weight": 900,
+          "color": "surface",
+          "letterSpacing": 0.5
+        }
+      },
+      "bar.bottom": {
+        "fill": "surface",
+        "border": {
+          "width": 3,
+          "color": "onSurface"
+        }
+      },
+      "toggle.switch": {
+        "variant": "square"
+      },
+      "toggle.switch:track": {
+        "border": {
+          "width": 2,
+          "color": "onSurface"
+        },
+        "fill": "surface",
+        "@checked": {
+          "fill": "red"
+        }
+      },
+      "toggle.switch:thumb": {
+        "fill": "onSurface"
+      },
+      "media.cover": {
+        "shape": "cut",
+        "radius": [
+          0,
+          10,
+          0,
+          10
+        ],
+        "border": {
+          "width": 2.5,
+          "color": "onSurface"
+        },
+        "shadow": 1
+      },
+      "media.cover:tag": {
+        "fill": "#0d0d0d"
+      },
+      "media.avatar": {
+        "variant": "square",
+        "border": {
+          "width": 2,
+          "color": "onSurface"
+        }
+      },
+      "surface.field": {
+        "fill": "surface",
+        "border": {
+          "width": 2,
+          "color": "onSurface"
+        },
+        "@focused": {
+          "border": {
+            "width": 2.5,
+            "color": "red"
+          }
+        }
+      }
+    }
+  }
+}

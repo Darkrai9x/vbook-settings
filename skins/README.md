@@ -4,6 +4,14 @@ Skin là một bộ "trang phục" cho trang đọc chữ: nền, khung giấy, 
 
 Trang này dành cho người muốn tự làm skin.
 
+> **Hướng dẫn đầy đủ** (skin cho cả ứng dụng `app` lẫn trang đọc `reader`, bằng tiếng Anh) nằm trong [`docs/`](docs/):
+> - [`docs/skin.md`](docs/skin.md): đặc tả `skin.json`, từ màu, chữ, icon, từng thành phần giao diện đến trang đọc.
+> - [`docs/skin.schema.json`](docs/skin.schema.json): JSON Schema để kiểm tra `skin.json` trước khi nhập.
+> - [`docs/skin-prompt.md`](docs/skin-prompt.md): prompt dán vào AI (ChatGPT, Claude, Gemini…) để AI viết cả gói skin.
+> - [`docs/samples/`](docs/samples/): các skin mẫu để sao chép.
+>
+> Phần dưới đây là bản tóm tắt cho skin trang đọc.
+
 - [Cấu trúc gói](#cấu-trúc-gói)
 - [Thử skin](#thử-skin)
 - [skin.json](#skinjson)
