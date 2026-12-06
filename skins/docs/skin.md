@@ -309,6 +309,7 @@ round them.
 | `control.button.primary` | the main call to action ("Continue reading", "Save") | `@pressed`, `@disabled` | `fill` (gradient OK), `border`, `shadow`, `shape`, `height` (min), `content`, `text`, `layers`; **V** as `control.button` |
 | `control.button.filled` | other filled buttons (sign in, compact actions) | `@disabled` | `layers` under the label; `"container": "replace"` makes them the whole button (then `content` = label colour) |
 | `control.iconButton` | bar buttons: back, search, actions | `@pressed` | `height` = box size (38) in a 48 dp target; `fill`, `border`, `shadow`, `shape`, `content` = glyph colour, `layers` |
+| `control.iconButton.wide` | the bar's pill beside the icon buttons (the translate pill in a top bar) | | as `control.iconButton`, which it takes; name it when the button's `layers` are a picture made for a square — a ring drawn `contain` sits in the middle of the pill. Give it a `frame` of the same picture cut across (`slice: [left, 0, right, 0]`): the ends stay round, the middle stretches |
 | `control.iconButton.plain` | icon buttons inside content (a row's delete, a toolbar toggle) — **only when the path is named**, else bare | `@selected`, `@pressed`, `@disabled` | as `control.iconButton` |
 | `control.chip` | chips and picker pills (genres, filters, translate pill) | `@selected` | `fill`, `border`, `shape`, `shadow`, `padding` (default `[12, 4]`), `content`, `text` (`case`, `color`), `layers` |
 | `control.tile` | choice tiles (fonts, actions, plans) | `@selected`, `@pressed` | `fill`, `border`, `shadow`, `shape`, `content`, `layers` |
@@ -378,7 +379,7 @@ A checkbox / radio whose style gives a `fill`, `border` or `shadow` is drawn who
 |---|---|---|
 | `separator.divider` | | `fill` = line colour, `height` = thickness (1), `margin` (start) = inset; **V** `solid`, `dashed`, `dotted`, `fade`, `none` (hides dividers) |
 | `separator.section` (section titles) | `:marker`, `:trail` | `text` (`case`, `font`, `color`), `content`, `layers`; **V** `plain`, `line` (a `:trail` line after: `height`, `fill`), `marker` (a `:marker` before: `height` 8, `fill`, `shape`, `layers`) |
-| `feedback.badge` (counts) | | `fill`, `border`, `shape`, `content` |
+| `feedback.badge` (counts) | | `fill`, `border`, `shape`, `content`. Counts on icons (unread messages, filters on) and beside rows; on icons, a style without `fill` keeps the app's solid red, so a count stays readable over the icon |
 | `feedback.tag` (small labels: a role, a status, a version) | | `fill`, `border`, `shape`, `content`, `text` |
 | `feedback.placeholder` (loading blocks; avatars stay round) | | `fill` (default: the accent at 14%), `radius`/`shape`, `border` |
 | `feedback.snackbar`, `feedback.toast` | | `fill` (gradient OK), `border`, `shape`, `shadow`, `content`, `text`, `layers` |

@@ -350,6 +350,42 @@
           }
         ]
       },
+      "control.iconButton.wide": {
+        "layers": [
+          {
+            "type": "frame",
+            "src": "images/pill_light.png",
+            "slice": [
+              72,
+              0,
+              72,
+              0
+            ],
+            "srcDensity": 3.6,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": false
+            }
+          },
+          {
+            "type": "frame",
+            "src": "images/pill_dark.png",
+            "slice": [
+              72,
+              0,
+              72,
+              0
+            ],
+            "srcDensity": 3.6,
+            "rect": {},
+            "z": -1,
+            "when": {
+              "dark": true
+            }
+          }
+        ]
+      },
       "control.row": {
         "icon": {
           "color": "ink",
