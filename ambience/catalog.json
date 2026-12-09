@@ -31,6 +31,22 @@
         "vi": "Âm thanh môi trường",
         "en": "Ambient sounds"
       }
+    },
+    {
+      "id": "vietnam",
+      "kind": "sound",
+      "name": {
+        "vi": "Âm thanh · Việt Nam",
+        "en": "Sounds · Vietnam"
+      }
+    },
+    {
+      "id": "indoor",
+      "kind": "sound",
+      "name": {
+        "vi": "Âm thanh · trong nhà",
+        "en": "Sounds · Indoors"
+      }
     }
   ],
   "tracks": [
@@ -1009,6 +1025,396 @@
       "genres": [],
       "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/pink-noise.m4a?v=1",
       "size": 610330
+    },
+    {
+      "id": "tinroof",
+      "group": "nature",
+      "name": {
+        "vi": "Mưa mái tôn",
+        "en": "Rain on tin roof"
+      },
+      "hint": {
+        "vi": "mưa rào, xóm nhỏ",
+        "en": "rain on a tin roof, village"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/tinroof.m4a?v=1",
+      "size": 537376
+    },
+    {
+      "id": "rain-inside",
+      "group": "nature",
+      "name": {
+        "vi": "Mưa ngoài hiên",
+        "en": "Rain from indoors"
+      },
+      "hint": {
+        "vi": "ngồi trong nhà nghe mưa",
+        "en": "listening to rain from indoors"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/rain-inside.m4a?v=1",
+      "size": 421719
+    },
+    {
+      "id": "car-rain",
+      "group": "nature",
+      "name": {
+        "vi": "Mưa trên xe",
+        "en": "Rain in the car"
+      },
+      "hint": {
+        "vi": "mưa gõ nóc xe, đô thị",
+        "en": "rain on the car roof, urban"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/car-rain.m4a?v=1",
+      "size": 613514
+    },
+    {
+      "id": "drip",
+      "group": "nature",
+      "name": {
+        "vi": "Giọt nước",
+        "en": "Dripping water"
+      },
+      "hint": {
+        "vi": "mưa tạnh, hang đá",
+        "en": "after the rain, a cave"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/drip.m4a?v=1",
+      "size": 615934
+    },
+    {
+      "id": "waterfall",
+      "group": "nature",
+      "name": {
+        "vi": "Thác nước",
+        "en": "Waterfall"
+      },
+      "hint": {
+        "vi": "núi rừng, tu tiên",
+        "en": "mountains, cultivation"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/waterfall.m4a?v=1",
+      "size": 615635
+    },
+    {
+      "id": "leaves",
+      "group": "nature",
+      "name": {
+        "vi": "Lá xào xạc",
+        "en": "Rustling leaves"
+      },
+      "hint": {
+        "vi": "gió qua rừng cây",
+        "en": "wind through the trees"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/leaves.m4a?v=1",
+      "size": 614497
+    },
+    {
+      "id": "cicada",
+      "group": "nature",
+      "name": {
+        "vi": "Ve sầu",
+        "en": "Cicadas"
+      },
+      "hint": {
+        "vi": "trưa hè, tuổi học trò",
+        "en": "summer noon, school days"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/cicada.m4a?v=1",
+      "size": 156907
+    },
+    {
+      "id": "frogs",
+      "group": "nature",
+      "name": {
+        "vi": "Ếch nhái",
+        "en": "Frogs"
+      },
+      "hint": {
+        "vi": "đêm đồng quê, ao làng",
+        "en": "countryside night, a pond"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/frogs.m4a?v=1",
+      "size": 618132
+    },
+    {
+      "id": "seagull",
+      "group": "nature",
+      "name": {
+        "vi": "Hải âu",
+        "en": "Seagulls"
+      },
+      "hint": {
+        "vi": "bờ biển, bến cảng",
+        "en": "seashore, harbour"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/seagull.m4a?v=1",
+      "size": 372096
+    },
+    {
+      "id": "hanoi-oldtown",
+      "group": "vietnam",
+      "name": {
+        "vi": "Phố cổ Hà Nội",
+        "en": "Hanoi Old Town"
+      },
+      "hint": {
+        "vi": "phố cổ, người qua lại",
+        "en": "old quarter, passers-by"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/hanoi-oldtown.m4a?v=1",
+      "size": 334679
+    },
+    {
+      "id": "hanoi-traffic",
+      "group": "vietnam",
+      "name": {
+        "vi": "Đường phố Hà Nội",
+        "en": "Hanoi traffic"
+      },
+      "hint": {
+        "vi": "xe máy, còi xe",
+        "en": "motorbikes and horns"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/hanoi-traffic.m4a?v=1",
+      "size": 613253
+    },
+    {
+      "id": "saigon-traffic",
+      "group": "vietnam",
+      "name": {
+        "vi": "Xe cộ Sài Gòn",
+        "en": "Saigon traffic"
+      },
+      "hint": {
+        "vi": "đô thị, nhộn nhịp",
+        "en": "busy city streets"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/saigon-traffic.m4a?v=1",
+      "size": 613201
+    },
+    {
+      "id": "saigon-market",
+      "group": "vietnam",
+      "name": {
+        "vi": "Chợ Bến Thành",
+        "en": "Ben Thanh market"
+      },
+      "hint": {
+        "vi": "chợ đông, mua bán",
+        "en": "crowded market"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/saigon-market.m4a?v=1",
+      "size": 249603
+    },
+    {
+      "id": "temple",
+      "group": "vietnam",
+      "name": {
+        "vi": "Sân chùa",
+        "en": "Temple courtyard"
+      },
+      "hint": {
+        "vi": "chùa chiền, thanh tịnh",
+        "en": "temple, stillness"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/temple.m4a?v=1",
+      "size": 331956
+    },
+    {
+      "id": "woodfish",
+      "group": "vietnam",
+      "name": {
+        "vi": "Tiếng mõ",
+        "en": "Wooden fish"
+      },
+      "hint": {
+        "vi": "tụng kinh, thiền",
+        "en": "chanting, meditation"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/woodfish.m4a?v=1",
+      "size": 288734
+    },
+    {
+      "id": "tea",
+      "group": "indoor",
+      "name": {
+        "vi": "Rót trà",
+        "en": "Pouring tea"
+      },
+      "hint": {
+        "vi": "trà đạo, thư thái",
+        "en": "tea ceremony, calm"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/tea.m4a?v=1",
+      "size": 166671
+    },
+    {
+      "id": "sizzle",
+      "group": "indoor",
+      "name": {
+        "vi": "Bếp xèo xèo",
+        "en": "Sizzling pan"
+      },
+      "hint": {
+        "vi": "nấu ăn, ấm cúng",
+        "en": "cooking, cosy"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/sizzle.m4a?v=1",
+      "size": 341405
+    },
+    {
+      "id": "rice-cooker",
+      "group": "indoor",
+      "name": {
+        "vi": "Nồi cơm sôi",
+        "en": "Rice cooker"
+      },
+      "hint": {
+        "vi": "bếp nhà, bữa cơm",
+        "en": "home kitchen, dinner"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/rice-cooker.m4a?v=1",
+      "size": 612982
+    },
+    {
+      "id": "broom",
+      "group": "indoor",
+      "name": {
+        "vi": "Quét nhà",
+        "en": "Sweeping"
+      },
+      "hint": {
+        "vi": "việc nhà, buổi sớm",
+        "en": "chores, early morning"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/broom.m4a?v=1",
+      "size": 612599
+    },
+    {
+      "id": "mop",
+      "group": "indoor",
+      "name": {
+        "vi": "Lau nhà",
+        "en": "Mopping"
+      },
+      "hint": {
+        "vi": "việc nhà",
+        "en": "chores"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/mop.m4a?v=1",
+      "size": 614911
+    },
+    {
+      "id": "haircut",
+      "group": "indoor",
+      "name": {
+        "vi": "Tiệm cắt tóc",
+        "en": "Barber shop"
+      },
+      "hint": {
+        "vi": "tiếng kéo, thư giãn",
+        "en": "scissors, relaxing"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/haircut.m4a?v=1",
+      "size": 412734
+    },
+    {
+      "id": "clock",
+      "group": "indoor",
+      "name": {
+        "vi": "Đồng hồ",
+        "en": "Ticking clock"
+      },
+      "hint": {
+        "vi": "đêm khuya, tĩnh lặng",
+        "en": "late night, quiet"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/clock.m4a?v=1",
+      "size": 626507
+    },
+    {
+      "id": "pages",
+      "group": "indoor",
+      "name": {
+        "vi": "Lật trang",
+        "en": "Turning pages"
+      },
+      "hint": {
+        "vi": "thư viện, đọc sách",
+        "en": "library, reading"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/pages.m4a?v=1",
+      "size": 619634
+    },
+    {
+      "id": "pencil",
+      "group": "indoor",
+      "name": {
+        "vi": "Bút chì",
+        "en": "Pencil on paper"
+      },
+      "hint": {
+        "vi": "bàn học, viết lách",
+        "en": "study desk, writing"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/pencil.m4a?v=1",
+      "size": 618688
+    },
+    {
+      "id": "typewriter",
+      "group": "indoor",
+      "name": {
+        "vi": "Máy đánh chữ",
+        "en": "Typewriter"
+      },
+      "hint": {
+        "vi": "nhà văn, hoài cổ",
+        "en": "a writer, vintage"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/typewriter.m4a?v=1",
+      "size": 610775
+    },
+    {
+      "id": "keyboard",
+      "group": "indoor",
+      "name": {
+        "vi": "Bàn phím",
+        "en": "Keyboard typing"
+      },
+      "hint": {
+        "vi": "văn phòng, làm việc",
+        "en": "office, focus"
+      },
+      "genres": [],
+      "url": "https://raw.githubusercontent.com/Darkrai9x/vbook-settings/main/ambience/keyboard.m4a?v=1",
+      "size": 607723
     }
   ]
 }
