@@ -79,5 +79,13 @@
     "description": "Nhận dạng chữ Telugu",
     "download_url": "https://github.com/Darkrai9x/vbook-settings/releases/download/ai-ocr/ppocr-telugu-layout.zip",
     "checksum": "72b14b340837987bb27395960185858de8846126b688e4b5e9bedbda165afdd3"
+  },
+  {
+    "id": "comic-mask",
+    "name": "Comic text mask",
+    "size_bytes": 12996305,
+    "description": "Lettering mask for the image translator's erase, shared by every pack",
+    "download_url": "https://github.com/Darkrai9x/vbook-settings/releases/download/ai-ocr/ppocr-mask.zip",
+    "checksum": "dbf5c24478032d96ef4ff2aa070cc25a7530994531282a289f615934ca8ce5a2"
   }
 ]
